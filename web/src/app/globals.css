@@ -1,0 +1,23 @@
+@import "tailwindcss";
+@import "../styles/base.css";
+@import "../styles/chrome.css";
+@import "../styles/home.css";
+@import "../styles/shop.css";
+@import "../styles/pages.css";
+@import "../styles/viewer.css";
+
+@theme {
+  --color-paper: #080808;
+  --color-night: #101010;
+  --color-carbon: #151515;
+  --color-raised: #1b1b1b;
+  --color-graphite: #262626;
+  --color-line: #303030;
+  --color-ink: #f4f3ef;
+  --color-soft: #b7b7b7;
+  --color-mute: #959595;
+  --color-crimson: #c8102e;
+  --color-active: #e32636;
+  --color-deep: #780d1e;
+  --font-sans: var(--font-text), Arial, sans-serif;
+}

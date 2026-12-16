@@ -1,0 +1,14 @@
+{
+  "name": "stigix-v2",
+  "version": "2.0.0",
+  "private": true,
+  "description": "STIGIX V2, Obsidian Red. Site on port 3005, API on port 5005.",
+  "scripts": {
+    "postinstall": "node scripts/setup/install.mjs",
+    "dev": "node scripts/development/run.mjs dev",
+    "build": "npm --prefix web run build",
+    "start": "node scripts/development/run.mjs start",
+    "check": "node scripts/development/check.mjs"
+  },
+  "engines": { "node": ">=22" }
+}

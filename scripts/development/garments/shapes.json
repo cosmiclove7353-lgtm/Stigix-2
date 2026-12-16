@@ -1,0 +1,162 @@
+{
+ "baseball-jersey-wide": {
+  "size": [
+   0.568,
+   0.708,
+   0.207
+  ],
+  "kilobytes": 501
+ },
+ "baseball-jersey": {
+  "size": [
+   0.534,
+   0.65,
+   0.236
+  ],
+  "kilobytes": 499
+ },
+ "baseball-pant": {
+  "size": [
+   0.325,
+   1.144,
+   0.194
+  ],
+  "kilobytes": 712
+ },
+ "basketball-short": {
+  "size": [
+   0.286,
+   0.625,
+   0.154
+  ],
+  "kilobytes": 398
+ },
+ "crew-tee": {
+  "size": [
+   0.53,
+   0.727,
+   0.219
+  ],
+  "kilobytes": 539
+ },
+ "hoody": {
+  "size": [
+   0.395,
+   0.883,
+   0.195
+  ],
+  "kilobytes": 594
+ },
+ "mandarin-tee": {
+  "size": [
+   0.535,
+   0.834,
+   0.236
+  ],
+  "kilobytes": 591
+ },
+ "pant": {
+  "size": [
+   0.32,
+   1.15,
+   0.157
+  ],
+  "kilobytes": 637
+ },
+ "polo": {
+  "size": [
+   0.516,
+   0.795,
+   0.221
+  ],
+  "kilobytes": 568
+ },
+ "pullover": {
+  "size": [
+   0.394,
+   0.724,
+   0.205
+  ],
+  "kilobytes": 528
+ },
+ "raglan-tee": {
+  "size": [
+   0.537,
+   0.776,
+   0.228
+  ],
+  "kilobytes": 563
+ },
+ "short": {
+  "size": [
+   0.35,
+   0.442,
+   0.187
+  ],
+  "kilobytes": 344
+ },
+ "skirt": {
+  "size": [
+   0.284,
+   0.398,
+   0.278
+  ],
+  "kilobytes": 270
+ },
+ "sleeveless": {
+  "size": [
+   0.341,
+   0.783,
+   0.238
+  ],
+  "kilobytes": 501
+ },
+ "training-short": {
+  "size": [
+   0.317,
+   0.537,
+   0.175
+  ],
+  "kilobytes": 383
+ },
+ "wind-jacket-short": {
+  "size": [
+   0.548,
+   0.737,
+   0.192
+  ],
+  "kilobytes": 481
+ },
+ "wind-jacket": {
+  "size": [
+   0.405,
+   0.743,
+   0.189
+  ],
+  "kilobytes": 543
+ },
+ "zip-jacket": {
+  "size": [
+   0.427,
+   0.765,
+   0.199
+  ],
+  "kilobytes": 593
+ },
+ "cap": {
+  "size": [
+   0.166,
+   0.153,
+   0.287
+  ],
+  "kilobytes": 554
+ },
+ "sock": {
+  "size": [
+   0.346,
+   0.347,
+   0.089
+  ],
+  "kilobytes": 164
+ }
+}

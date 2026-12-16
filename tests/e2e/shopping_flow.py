@@ -1,0 +1,46 @@
+# Real interaction test of shop, quote, configurator, forms, keyboard and navigation
+import sys;from pathlib import Path;sys.path.insert(0,str(Path(__file__).resolve().parent.parent));from settings import BASE as B,OUT,ROOT
+from playwright.sync_api import sync_playwright
+import json,os,glob
+res=[];errs=[]
+def ok(n,c,x=''): res.append((bool(c),n,str(x)[:160]))
+with sync_playwright() as p:
+    b=p.chromium.launch();c=b.new_context(viewport={'width':1440,'height':860});g=c.new_page()
+    g.on('console',lambda m:errs.append(m.text[:300]) if m.type=='error' else None);g.on('pageerror',lambda e:errs.append('PAGE '+str(e)[:300]))
+    g.goto(B+'/');g.wait_for_timeout(1500)
+    g.click('[data-menu=sports]');g.wait_for_timeout(800);g.screenshot(path=OUT/'f1.png');ok('menu opens',g.locator('.atlas-l a',has_text='Cricket').first.is_visible());g.hover('.atlas-l li:nth-child(5) a');g.wait_for_timeout(500);ok('menu follows the pointer',g.locator('.atlas-s p').inner_text()=='Field Hockey');g.hover('.atlas-l li:nth-child(1) a');g.wait_for_timeout(500)
+    g.locator('.atlas-s a',has_text='Playing Shirt & Pant').click();g.wait_for_url('**/play-shirt-pant-cricket/');ok('mega link navigates',True);g.wait_for_timeout(900)
+    ok('menu closed after navigation',g.locator('.hd.open').count()==0);ok('8 cricket cards',g.locator('.card').count()==8,g.locator('.card').count())
+    g.goto(B+'/shop/');g.wait_for_timeout(900);ok('12 cards first page',g.locator('.card').count()==12)
+    g.get_by_role('button',name='Show more').click();g.wait_for_timeout(300);ok('load more',g.locator('.card').count()==24)
+    g.locator('.pl-main label',has_text='Basketball').first.click();g.wait_for_timeout(700);ok('filter sport',g.locator('.pl-bar p').inner_text().lower()=='14 designs',g.locator('.pl-bar p').inner_text())
+    g.locator('.pl-main label',has_text='Yellow').first.click();g.wait_for_timeout(700);n=g.locator('.pl-bar p').inner_text();ok('filter colour narrows',int(n.split()[0])<14,n)
+    g.get_by_role('button',name='Clear filters').first.click();g.select_option('.pl-s select','za');g.wait_for_timeout(700);ok('sort Z-A',g.locator('.card h3').first.inner_text().lower().startswith('wind'),g.locator('.card h3').first.inner_text())
+    g.locator('.card').first.hover();g.wait_for_timeout(700);g.screenshot(path=OUT/'f2.png');g.locator('.card .quick').first.click();g.wait_for_timeout(700);ok('quick view',g.locator('dialog.sheet-center[open] h2').is_visible());g.screenshot(path=OUT/'f3.png');g.keyboard.press('Escape');g.wait_for_timeout(600);ok('escape closes dialog',g.locator('dialog[open]').count()==0)
+    g.locator('.card .wish').first.click();ok('wishlist count',g.locator('.hd-tools b').first.inner_text()=='1')
+    g.locator('.card h3 a').first.click();g.wait_for_url('**/product/**');g.wait_for_timeout(1000);ok('product opens',g.locator('h1').inner_text()!='')
+    g.locator('.pd .btn',has_text='Add to quote bag').click();g.wait_for_timeout(200);ok('size required',g.get_by_role('alert').filter(has_text='Choose a size').is_visible())
+    g.locator('.pd .sz label',has_text='Large').first.click();g.get_by_role('button',name='More').click();g.locator('.pd .btn',has_text='Add to quote bag').click();g.wait_for_timeout(800);ok('bag drawer opens',g.locator('dialog.sheet-right[open] .line').count()==1);g.screenshot(path=OUT/'f4.png')
+    ok('bag qty 2',g.locator('dialog[open] .qty input').input_value()=='2');g.locator('dialog[open] .btn',has_text='Request a quote').click();g.wait_for_url('**/checkout/');g.wait_for_timeout(900);ok('drawer closed on navigation',g.locator('dialog[open]').count()==0)
+    g.locator('main form .btn',has_text='Send quote request').click();g.wait_for_timeout(200);ok('form errors shown',g.locator('main .err').count()>=2,g.locator('main .err').all_inner_texts())
+    g.fill('input[name=name]','Test Person');g.fill('input[name=email]','bad');g.locator('main form .btn').last.click();ok('bad email caught',g.get_by_text('Enter an email address').is_visible())
+    g.fill('input[name=email]','test@example.com');g.fill('textarea[name=message]','Testing');open('/tmp/fake.png','wb').write(b'not an image');g.set_input_files('main input[type=file]','/tmp/fake.png');g.locator('main form .btn').last.click();g.wait_for_timeout(900);ok('server rejects fake image',g.get_by_text('Attach PNG, JPG').is_visible())
+    g.locator('.files .link').click();g.locator('main form .btn').last.click();g.wait_for_timeout(1200);ok('quote saved in sandbox',g.get_by_text('Request saved').is_visible());ok('bag emptied',g.locator('.hd-tools button b').count()==0)
+    g.goto(B+'/my-account/');g.wait_for_timeout(600);ok('request history',g.locator('.hist li').count()==1);ok('profile remembered',g.input_value('#ac-e')=='test@example.com')
+    g.goto(B+'/wishlist/');g.wait_for_timeout(600);ok('wishlist page',g.locator('.card').count()==1)
+    g.get_by_role('button',name='Search').click();g.wait_for_timeout(500);g.keyboard.type('navy polo');g.wait_for_timeout(500);ok('live search',g.locator('.search-hits li').count()>0,g.locator('.search > p').inner_text());g.keyboard.press('Enter');g.wait_for_url('**/search/**');ok('search keeps every letter',g.url.endswith('navy%20polo'),g.url);g.wait_for_timeout(1500);ok('search page',g.locator('.card').count()>0)
+    g.goto(B+'/search/?q=zzzz');g.wait_for_timeout(500);ok('empty search state',g.get_by_text('No designs match').first.is_visible())
+    g.goto(B+'/teamwear/design/?sport=baseball');g.wait_for_selector('canvas[data-ready]');ok('designer deep link',g.locator('input[name=sport]:checked + span').inner_text().lower()=='baseball');g.screenshot(path=OUT/'f5.png')
+    h=lambda:g.evaluate('document.querySelector(".dz canvas").toDataURL().length');a=h();g.get_by_role('button',name='Next: colors').click();g.wait_for_timeout(300);g.locator('input[name="Main color"][aria-label=Maroon]').check(force=True);g.keyboard.press('ArrowRight');ok('arrow keys keep focus',g.evaluate('document.activeElement.getAttribute("aria-label")')=='Yellow');g.locator('input[name="Main color"][aria-label=Maroon]').check(force=True);g.locator('input[name="Second color"][aria-label="Off White"]').check(force=True);g.wait_for_timeout(500);ok('colour changes preview',h()!=a);g.screenshot(path=OUT/'f6.png')
+    g.get_by_role('button',name='Next: details').click();g.fill('#dz-t','Riverside CC');g.get_by_label('Player 1 number').fill('23');g.get_by_label('Player 1 name').fill('Morgan');g.get_by_role('button',name='Add player').click();ok('roster row added',g.locator('.dz-roster li').count()==2);g.wait_for_timeout(500);g.screenshot(path=OUT/'f7.png')
+    g.set_input_files('#dz-l',str(ROOT/'web/public/images/brand/stigix-share-card.jpg'));g.wait_for_timeout(600);ok('logo accepted',g.locator('.drop span').inner_text()=='stigix-share-card.jpg')
+    g.get_by_role('button',name='Next: sizes').click();g.get_by_role('button',name='Next: review').click();ok('sizes prompt',g.get_by_text('Add at least one size').is_visible());g.get_by_role('button',name='More').nth(2).click();g.get_by_role('button',name='Next: review').click();g.wait_for_timeout(400);ok('summary',g.locator('.dz-sum').inner_text().count('Morgan')==1);g.screenshot(path=OUT/'f8.png')
+    g.locator('.dz form .btn').click();g.wait_for_timeout(1500);ok('teamwear request with logo saved',g.get_by_text('Request saved').is_visible())
+    d=max(glob.glob(str(ROOT/'api/database/uploads/*')),key=os.path.getmtime);ok('logo stored under a random name',os.path.basename(d).endswith('.jpg') and 'stigix-share-card.jpg'!=os.path.basename(d),d)
+    r=c.request
+    for u,t in (('/home-2/','/'),('/sports/cricket/','/product-category/cricket/'),('/customization/','/teamwear/design/'),('/privacy/','/privacy-policy/'),('/product-category/cricket/page/2/','/product-category/cricket/')):
+        q=r.get(B+u,max_redirects=0);ok('redirect '+u,q.status in(301,308) and q.headers['location'].endswith(t),q.headers.get('location'))
+    ok('404 status',r.get(B+'/nope/').status==404);ok('cross-origin post blocked',r.post(B+'/api/enquiries/',multipart={'name':'x'},headers={'origin':'https://evil.test'}).status==403)
+    b.close()
+for s,n,x in res: print('PASS' if s else 'FAIL',n,'' if s else x)
+print(sum(r[0] for r in res),'/',len(res),'console errors:',errs)

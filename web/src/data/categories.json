@@ -1,0 +1,152 @@
+[
+ {
+  "slug": "cricket",
+  "name": "Cricket",
+  "image": "sport.cricket",
+  "template": "cricket",
+  "intro": "Shirts and pants cut for long days in the field, with training sets to match.",
+  "subs": [
+   {
+    "slug": "play-shirt-pant-cricket",
+    "name": "Playing Shirt & Pant"
+   },
+   {
+    "slug": "training-shirt-pant-short-cricket",
+    "name": "Training Shirt, Pant & Short"
+   }
+  ]
+ },
+ {
+  "slug": "soccer",
+  "name": "Soccer",
+  "image": "sport.soccer",
+  "template": "soccer",
+  "intro": "Match shirts and shorts designed as one kit, plus training sets for the week.",
+  "subs": [
+   {
+    "slug": "playing-shirt-short-soccer",
+    "name": "Playing Shirt & Short"
+   },
+   {
+    "slug": "training-shirt-pant-short-soccer",
+    "name": "Training Shirt, Pant & Short"
+   }
+  ]
+ },
+ {
+  "slug": "baseball",
+  "name": "Baseball",
+  "image": "sport.baseball",
+  "template": "baseball",
+  "intro": "Button-front jerseys, T-shirts and playing pants, with matching training wear.",
+  "subs": [
+   {
+    "slug": "playing-jersey",
+    "name": "Playing Jersey"
+   },
+   {
+    "slug": "playing-pant",
+    "name": "Playing Pant"
+   },
+   {
+    "slug": "training-shirt-pant-short",
+    "name": "Training Shirt, Pant & Short"
+   }
+  ]
+ },
+ {
+  "slug": "basketball",
+  "name": "Basketball",
+  "image": "sport.basketball",
+  "template": "basketball",
+  "intro": "Sleeveless jerseys and shorts with bold graphics that carry through the set.",
+  "subs": [
+   {
+    "slug": "play-shirt-short-basketball",
+    "name": "Playing Jersey & Short"
+   },
+   {
+    "slug": "training-shirt-pant-short-basketball",
+    "name": "Training Shirt, Pant & Short"
+   }
+  ]
+ },
+ {
+  "slug": "field-hockey",
+  "name": "Field Hockey",
+  "image": "sport.field-hockey",
+  "template": "field-hockey",
+  "intro": "Shirts paired with shorts or skirts, so one design works for every squad.",
+  "subs": [
+   {
+    "slug": "playing-shirt-short-field-hockey",
+    "name": "Playing Shirt & Short"
+   },
+   {
+    "slug": "playing-shirt-skirt-field-hockey",
+    "name": "Playing Shirt & Skirt"
+   },
+   {
+    "slug": "training-shirt-pant-short-field-hockey",
+    "name": "Training Shirt, Pant & Short"
+   }
+  ]
+ },
+ {
+  "slug": "track-field",
+  "name": "Track & Field",
+  "image": "sport.track-field",
+  "template": "track",
+  "intro": "Tops and bottoms for race day, with training sets for everything before it.",
+  "subs": [
+   {
+    "slug": "playing-shirt-short",
+    "name": "Playing Shirt & Short"
+   },
+   {
+    "slug": "training-shirt-pant-short-track-field",
+    "name": "Training Shirt, Pant & Short"
+   }
+  ]
+ },
+ {
+  "slug": "performance",
+  "name": "Performance",
+  "image": "sport.performance",
+  "intro": "Track suits, fleece, hoodies, polos, wind jackets, caps and socks for the whole club.",
+  "subs": [
+   {
+    "slug": "track-suit",
+    "name": "Track Suit"
+   },
+   {
+    "slug": "fleece-full-sleeves",
+    "name": "Fleece Full Sleeves"
+   },
+   {
+    "slug": "hoodies-full-sleeves",
+    "name": "Hoodies Full Sleeves"
+   },
+   {
+    "slug": "polo",
+    "name": "Polo"
+   },
+   {
+    "slug": "wind-jacket-full-sleeves",
+    "name": "Wind Jacket Full Sleeves"
+   },
+   {
+    "slug": "wind-jacket-half-sleeves",
+    "name": "Wind Jacket Half Sleeves"
+   },
+   {
+    "slug": "caps",
+    "name": "Caps"
+   },
+   {
+    "slug": "socks",
+    "name": "Socks"
+   }
+  ]
+ }
+]

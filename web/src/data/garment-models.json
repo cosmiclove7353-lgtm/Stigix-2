@@ -1,0 +1,2576 @@
+{
+ "baseball-jersey-a": {
+  "fabric": "knit",
+  "parts": [
+   {
+    "role": "top",
+    "shape": "baseball-jersey",
+    "back": true,
+    "size": [
+     0.534,
+     0.65,
+     0.236
+    ]
+   }
+  ]
+ },
+ "baseball-jersey-b": {
+  "fabric": "knit",
+  "parts": [
+   {
+    "role": "top",
+    "shape": "baseball-jersey",
+    "back": true,
+    "size": [
+     0.534,
+     0.65,
+     0.236
+    ]
+   }
+  ]
+ },
+ "baseball-jersey-c": {
+  "fabric": "knit",
+  "parts": [
+   {
+    "role": "top",
+    "shape": "baseball-jersey",
+    "back": true,
+    "size": [
+     0.534,
+     0.65,
+     0.236
+    ]
+   }
+  ]
+ },
+ "baseball-jersey-d": {
+  "fabric": "knit",
+  "parts": [
+   {
+    "role": "top",
+    "shape": "baseball-jersey",
+    "back": true,
+    "size": [
+     0.534,
+     0.65,
+     0.236
+    ]
+   }
+  ]
+ },
+ "baseball-jersey-e": {
+  "fabric": "knit",
+  "parts": [
+   {
+    "role": "top",
+    "shape": "baseball-jersey",
+    "back": true,
+    "size": [
+     0.534,
+     0.65,
+     0.236
+    ]
+   }
+  ]
+ },
+ "baseball-jersey-f": {
+  "fabric": "knit",
+  "parts": [
+   {
+    "role": "top",
+    "shape": "baseball-jersey",
+    "back": true,
+    "size": [
+     0.534,
+     0.65,
+     0.236
+    ]
+   }
+  ]
+ },
+ "baseball-jersey-g": {
+  "fabric": "knit",
+  "parts": [
+   {
+    "role": "top",
+    "shape": "baseball-jersey",
+    "back": true,
+    "size": [
+     0.534,
+     0.65,
+     0.236
+    ]
+   }
+  ]
+ },
+ "baseball-jersey-h": {
+  "fabric": "knit",
+  "parts": [
+   {
+    "role": "top",
+    "shape": "baseball-jersey",
+    "back": true,
+    "size": [
+     0.534,
+     0.65,
+     0.236
+    ]
+   }
+  ]
+ },
+ "baseball-jersey-i": {
+  "fabric": "knit",
+  "parts": [
+   {
+    "role": "top",
+    "shape": "baseball-jersey-wide",
+    "back": true,
+    "size": [
+     0.568,
+     0.708,
+     0.207
+    ]
+   }
+  ]
+ },
+ "baseball-jersey-j": {
+  "fabric": "knit",
+  "parts": [
+   {
+    "role": "top",
+    "shape": "baseball-jersey",
+    "back": true,
+    "size": [
+     0.534,
+     0.65,
+     0.236
+    ]
+   }
+  ]
+ },
+ "baseball-jersey-k": {
+  "fabric": "knit",
+  "parts": [
+   {
+    "role": "top",
+    "shape": "baseball-jersey",
+    "back": true,
+    "size": [
+     0.534,
+     0.65,
+     0.236
+    ]
+   }
+  ]
+ },
+ "baseball-jersey-l": {
+  "fabric": "knit",
+  "parts": [
+   {
+    "role": "top",
+    "shape": "baseball-jersey",
+    "back": true,
+    "size": [
+     0.534,
+     0.65,
+     0.236
+    ]
+   }
+  ]
+ },
+ "baseball-jersey-m": {
+  "fabric": "knit",
+  "parts": [
+   {
+    "role": "top",
+    "shape": "baseball-jersey",
+    "back": true,
+    "size": [
+     0.534,
+     0.65,
+     0.236
+    ]
+   }
+  ]
+ },
+ "baseball-pant-a": {
+  "fabric": "knit",
+  "parts": [
+   {
+    "role": "bottom",
+    "shape": "baseball-pant",
+    "back": true,
+    "size": [
+     0.325,
+     1.144,
+     0.194
+    ]
+   }
+  ]
+ },
+ "baseball-pant-b": {
+  "fabric": "knit",
+  "parts": [
+   {
+    "role": "bottom",
+    "shape": "baseball-pant",
+    "back": true,
+    "size": [
+     0.325,
+     1.144,
+     0.194
+    ]
+   }
+  ]
+ },
+ "baseball-pant-c": {
+  "fabric": "knit",
+  "parts": [
+   {
+    "role": "bottom",
+    "shape": "baseball-pant",
+    "back": true,
+    "size": [
+     0.325,
+     1.144,
+     0.194
+    ]
+   }
+  ]
+ },
+ "baseball-pant-d": {
+  "fabric": "knit",
+  "parts": [
+   {
+    "role": "bottom",
+    "shape": "baseball-pant",
+    "back": true,
+    "size": [
+     0.325,
+     1.144,
+     0.194
+    ]
+   }
+  ]
+ },
+ "basketball-a": {
+  "fabric": "mesh",
+  "parts": [
+   {
+    "role": "top",
+    "shape": "sleeveless",
+    "back": true,
+    "size": [
+     0.341,
+     0.783,
+     0.238
+    ]
+   },
+   {
+    "role": "bottom",
+    "shape": "basketball-short",
+    "back": true,
+    "size": [
+     0.286,
+     0.625,
+     0.154
+    ],
+    "worn": {
+     "tuck": 0.17,
+     "squeeze": [
+      1,
+      1
+     ]
+    }
+   }
+  ]
+ },
+ "basketball-b": {
+  "fabric": "mesh",
+  "parts": [
+   {
+    "role": "top",
+    "shape": "sleeveless",
+    "back": true,
+    "size": [
+     0.341,
+     0.783,
+     0.238
+    ]
+   },
+   {
+    "role": "bottom",
+    "shape": "basketball-short",
+    "back": true,
+    "size": [
+     0.286,
+     0.625,
+     0.154
+    ],
+    "worn": {
+     "tuck": 0.17,
+     "squeeze": [
+      1,
+      1
+     ]
+    }
+   }
+  ]
+ },
+ "basketball-c": {
+  "fabric": "mesh",
+  "parts": [
+   {
+    "role": "top",
+    "shape": "sleeveless",
+    "back": true,
+    "size": [
+     0.341,
+     0.783,
+     0.238
+    ]
+   },
+   {
+    "role": "bottom",
+    "shape": "basketball-short",
+    "back": true,
+    "size": [
+     0.286,
+     0.625,
+     0.154
+    ],
+    "worn": {
+     "tuck": 0.17,
+     "squeeze": [
+      1,
+      1
+     ]
+    }
+   }
+  ]
+ },
+ "basketball-d": {
+  "fabric": "mesh",
+  "parts": [
+   {
+    "role": "top",
+    "shape": "sleeveless",
+    "back": true,
+    "size": [
+     0.341,
+     0.783,
+     0.238
+    ]
+   },
+   {
+    "role": "bottom",
+    "shape": "basketball-short",
+    "back": true,
+    "size": [
+     0.286,
+     0.625,
+     0.154
+    ],
+    "worn": {
+     "tuck": 0.17,
+     "squeeze": [
+      1,
+      1
+     ]
+    }
+   }
+  ]
+ },
+ "basketball-e": {
+  "fabric": "mesh",
+  "parts": [
+   {
+    "role": "top",
+    "shape": "sleeveless",
+    "back": true,
+    "size": [
+     0.341,
+     0.783,
+     0.238
+    ]
+   },
+   {
+    "role": "bottom",
+    "shape": "basketball-short",
+    "back": true,
+    "size": [
+     0.286,
+     0.625,
+     0.154
+    ],
+    "worn": {
+     "tuck": 0.17,
+     "squeeze": [
+      1,
+      1
+     ]
+    }
+   }
+  ]
+ },
+ "basketball-f": {
+  "fabric": "mesh",
+  "parts": [
+   {
+    "role": "top",
+    "shape": "sleeveless",
+    "back": true,
+    "size": [
+     0.341,
+     0.783,
+     0.238
+    ]
+   },
+   {
+    "role": "bottom",
+    "shape": "basketball-short",
+    "back": true,
+    "size": [
+     0.286,
+     0.625,
+     0.154
+    ],
+    "worn": {
+     "tuck": 0.17,
+     "squeeze": [
+      1,
+      1
+     ]
+    }
+   }
+  ]
+ },
+ "basketball-g": {
+  "fabric": "mesh",
+  "parts": [
+   {
+    "role": "top",
+    "shape": "sleeveless",
+    "back": true,
+    "size": [
+     0.341,
+     0.783,
+     0.238
+    ]
+   },
+   {
+    "role": "bottom",
+    "shape": "basketball-short",
+    "back": true,
+    "size": [
+     0.286,
+     0.625,
+     0.154
+    ],
+    "worn": {
+     "tuck": 0.17,
+     "squeeze": [
+      1,
+      1
+     ]
+    }
+   }
+  ]
+ },
+ "basketball-h": {
+  "fabric": "mesh",
+  "parts": [
+   {
+    "role": "top",
+    "shape": "sleeveless",
+    "back": true,
+    "size": [
+     0.341,
+     0.783,
+     0.238
+    ]
+   },
+   {
+    "role": "bottom",
+    "shape": "basketball-short",
+    "back": true,
+    "size": [
+     0.286,
+     0.625,
+     0.154
+    ],
+    "worn": {
+     "tuck": 0.17,
+     "squeeze": [
+      1,
+      1
+     ]
+    }
+   }
+  ]
+ },
+ "cricket-a": {
+  "fabric": "knit",
+  "parts": [
+   {
+    "role": "top",
+    "shape": "raglan-tee",
+    "back": true,
+    "size": [
+     0.537,
+     0.776,
+     0.228
+    ]
+   },
+   {
+    "role": "bottom",
+    "shape": "pant",
+    "back": true,
+    "size": [
+     0.32,
+     1.15,
+     0.157
+    ],
+    "worn": {
+     "tuck": 0.17,
+     "squeeze": [
+      0.868,
+      1
+     ]
+    }
+   }
+  ]
+ },
+ "cricket-b": {
+  "fabric": "knit",
+  "parts": [
+   {
+    "role": "top",
+    "shape": "raglan-tee",
+    "back": true,
+    "size": [
+     0.537,
+     0.776,
+     0.228
+    ]
+   },
+   {
+    "role": "bottom",
+    "shape": "pant",
+    "back": true,
+    "size": [
+     0.32,
+     1.15,
+     0.157
+    ],
+    "worn": {
+     "tuck": 0.17,
+     "squeeze": [
+      0.868,
+      1
+     ]
+    }
+   }
+  ]
+ },
+ "cricket-c": {
+  "fabric": "knit",
+  "parts": [
+   {
+    "role": "top",
+    "shape": "raglan-tee",
+    "back": true,
+    "size": [
+     0.537,
+     0.776,
+     0.228
+    ]
+   },
+   {
+    "role": "bottom",
+    "shape": "pant",
+    "back": true,
+    "size": [
+     0.32,
+     1.15,
+     0.157
+    ],
+    "worn": {
+     "tuck": 0.17,
+     "squeeze": [
+      0.868,
+      1
+     ]
+    }
+   }
+  ]
+ },
+ "cricket-d": {
+  "fabric": "knit",
+  "parts": [
+   {
+    "role": "top",
+    "shape": "raglan-tee",
+    "back": true,
+    "size": [
+     0.537,
+     0.776,
+     0.228
+    ]
+   },
+   {
+    "role": "bottom",
+    "shape": "pant",
+    "back": true,
+    "size": [
+     0.32,
+     1.15,
+     0.157
+    ],
+    "worn": {
+     "tuck": 0.17,
+     "squeeze": [
+      0.868,
+      1
+     ]
+    }
+   }
+  ]
+ },
+ "cricket-e": {
+  "fabric": "knit",
+  "parts": [
+   {
+    "role": "top",
+    "shape": "raglan-tee",
+    "back": true,
+    "size": [
+     0.537,
+     0.776,
+     0.228
+    ]
+   },
+   {
+    "role": "bottom",
+    "shape": "pant",
+    "back": true,
+    "size": [
+     0.32,
+     1.15,
+     0.157
+    ],
+    "worn": {
+     "tuck": 0.17,
+     "squeeze": [
+      0.868,
+      1
+     ]
+    }
+   }
+  ]
+ },
+ "cricket-f": {
+  "fabric": "knit",
+  "parts": [
+   {
+    "role": "top",
+    "shape": "raglan-tee",
+    "back": true,
+    "size": [
+     0.537,
+     0.776,
+     0.228
+    ]
+   },
+   {
+    "role": "bottom",
+    "shape": "pant",
+    "back": true,
+    "size": [
+     0.32,
+     1.15,
+     0.157
+    ],
+    "worn": {
+     "tuck": 0.17,
+     "squeeze": [
+      0.868,
+      1
+     ]
+    }
+   }
+  ]
+ },
+ "cricket-g": {
+  "fabric": "knit",
+  "parts": [
+   {
+    "role": "top",
+    "shape": "raglan-tee",
+    "back": true,
+    "size": [
+     0.537,
+     0.776,
+     0.228
+    ]
+   },
+   {
+    "role": "bottom",
+    "shape": "pant",
+    "back": true,
+    "size": [
+     0.32,
+     1.15,
+     0.157
+    ],
+    "worn": {
+     "tuck": 0.17,
+     "squeeze": [
+      0.868,
+      1
+     ]
+    }
+   }
+  ]
+ },
+ "cricket-h": {
+  "fabric": "knit",
+  "parts": [
+   {
+    "role": "top",
+    "shape": "crew-tee",
+    "back": true,
+    "size": [
+     0.53,
+     0.727,
+     0.219
+    ]
+   },
+   {
+    "role": "bottom",
+    "shape": "pant",
+    "back": true,
+    "size": [
+     0.32,
+     1.15,
+     0.157
+    ],
+    "worn": {
+     "tuck": 0.17,
+     "squeeze": [
+      0.841,
+      1
+     ]
+    }
+   }
+  ]
+ },
+ "hockey-short-a": {
+  "fabric": "knit",
+  "parts": [
+   {
+    "role": "top",
+    "shape": "raglan-tee",
+    "back": true,
+    "size": [
+     0.537,
+     0.776,
+     0.228
+    ]
+   },
+   {
+    "role": "bottom",
+    "shape": "short",
+    "back": true,
+    "size": [
+     0.35,
+     0.442,
+     0.187
+    ],
+    "worn": {
+     "tuck": 0.15,
+     "squeeze": [
+      0.806,
+      1
+     ]
+    }
+   }
+  ]
+ },
+ "hockey-short-b": {
+  "fabric": "knit",
+  "parts": [
+   {
+    "role": "top",
+    "shape": "raglan-tee",
+    "back": true,
+    "size": [
+     0.537,
+     0.776,
+     0.228
+    ]
+   },
+   {
+    "role": "bottom",
+    "shape": "short",
+    "back": true,
+    "size": [
+     0.35,
+     0.442,
+     0.187
+    ],
+    "worn": {
+     "tuck": 0.15,
+     "squeeze": [
+      0.806,
+      1
+     ]
+    }
+   }
+  ]
+ },
+ "hockey-short-c": {
+  "fabric": "knit",
+  "parts": [
+   {
+    "role": "top",
+    "shape": "sleeveless",
+    "back": true,
+    "size": [
+     0.341,
+     0.783,
+     0.238
+    ]
+   },
+   {
+    "role": "bottom",
+    "shape": "short",
+    "back": true,
+    "size": [
+     0.35,
+     0.442,
+     0.187
+    ],
+    "worn": {
+     "tuck": 0.15,
+     "squeeze": [
+      0.797,
+      1
+     ]
+    }
+   }
+  ]
+ },
+ "hockey-short-d": {
+  "fabric": "knit",
+  "parts": [
+   {
+    "role": "top",
+    "shape": "raglan-tee",
+    "back": true,
+    "size": [
+     0.537,
+     0.776,
+     0.228
+    ]
+   },
+   {
+    "role": "bottom",
+    "shape": "short",
+    "back": true,
+    "size": [
+     0.35,
+     0.442,
+     0.187
+    ],
+    "worn": {
+     "tuck": 0.15,
+     "squeeze": [
+      0.806,
+      1
+     ]
+    }
+   }
+  ]
+ },
+ "hockey-short-e": {
+  "fabric": "knit",
+  "parts": [
+   {
+    "role": "top",
+    "shape": "sleeveless",
+    "back": true,
+    "size": [
+     0.341,
+     0.783,
+     0.238
+    ]
+   },
+   {
+    "role": "bottom",
+    "shape": "short",
+    "back": true,
+    "size": [
+     0.35,
+     0.442,
+     0.187
+    ],
+    "worn": {
+     "tuck": 0.15,
+     "squeeze": [
+      0.797,
+      1
+     ]
+    }
+   }
+  ]
+ },
+ "hockey-short-f": {
+  "fabric": "knit",
+  "parts": [
+   {
+    "role": "top",
+    "shape": "sleeveless",
+    "back": true,
+    "size": [
+     0.341,
+     0.783,
+     0.238
+    ]
+   },
+   {
+    "role": "bottom",
+    "shape": "short",
+    "back": true,
+    "size": [
+     0.35,
+     0.442,
+     0.187
+    ],
+    "worn": {
+     "tuck": 0.15,
+     "squeeze": [
+      0.797,
+      1
+     ]
+    }
+   }
+  ]
+ },
+ "hockey-short-g": {
+  "fabric": "knit",
+  "parts": [
+   {
+    "role": "top",
+    "shape": "raglan-tee",
+    "back": true,
+    "size": [
+     0.537,
+     0.776,
+     0.228
+    ]
+   },
+   {
+    "role": "bottom",
+    "shape": "short",
+    "back": true,
+    "size": [
+     0.35,
+     0.442,
+     0.187
+    ],
+    "worn": {
+     "tuck": 0.15,
+     "squeeze": [
+      0.806,
+      1
+     ]
+    }
+   }
+  ]
+ },
+ "hockey-skirt-a": {
+  "fabric": "knit",
+  "parts": [
+   {
+    "role": "top",
+    "shape": "raglan-tee",
+    "back": true,
+    "size": [
+     0.537,
+     0.776,
+     0.228
+    ]
+   },
+   {
+    "role": "bottom",
+    "shape": "skirt",
+    "back": true,
+    "size": [
+     0.284,
+     0.398,
+     0.278
+    ],
+    "worn": {
+     "tuck": 0.13,
+     "squeeze": [
+      0.999,
+      0.965
+     ]
+    }
+   }
+  ]
+ },
+ "hockey-skirt-b": {
+  "fabric": "knit",
+  "parts": [
+   {
+    "role": "top",
+    "shape": "raglan-tee",
+    "back": true,
+    "size": [
+     0.537,
+     0.776,
+     0.228
+    ]
+   },
+   {
+    "role": "bottom",
+    "shape": "skirt",
+    "back": true,
+    "size": [
+     0.284,
+     0.398,
+     0.278
+    ],
+    "worn": {
+     "tuck": 0.13,
+     "squeeze": [
+      0.999,
+      0.965
+     ]
+    }
+   }
+  ]
+ },
+ "hockey-skirt-c": {
+  "fabric": "knit",
+  "parts": [
+   {
+    "role": "top",
+    "shape": "sleeveless",
+    "back": true,
+    "size": [
+     0.341,
+     0.783,
+     0.238
+    ]
+   },
+   {
+    "role": "bottom",
+    "shape": "skirt",
+    "back": true,
+    "size": [
+     0.284,
+     0.398,
+     0.278
+    ],
+    "worn": {
+     "tuck": 0.13,
+     "squeeze": [
+      0.987,
+      0.943
+     ]
+    }
+   }
+  ]
+ },
+ "hockey-skirt-d": {
+  "fabric": "knit",
+  "parts": [
+   {
+    "role": "top",
+    "shape": "sleeveless",
+    "back": true,
+    "size": [
+     0.341,
+     0.783,
+     0.238
+    ]
+   },
+   {
+    "role": "bottom",
+    "shape": "skirt",
+    "back": true,
+    "size": [
+     0.284,
+     0.398,
+     0.278
+    ],
+    "worn": {
+     "tuck": 0.13,
+     "squeeze": [
+      0.987,
+      0.943
+     ]
+    }
+   }
+  ]
+ },
+ "hockey-skirt-e": {
+  "fabric": "knit",
+  "parts": [
+   {
+    "role": "top",
+    "shape": "sleeveless",
+    "back": true,
+    "size": [
+     0.341,
+     0.783,
+     0.238
+    ]
+   },
+   {
+    "role": "bottom",
+    "shape": "skirt",
+    "back": true,
+    "size": [
+     0.284,
+     0.398,
+     0.278
+    ],
+    "worn": {
+     "tuck": 0.13,
+     "squeeze": [
+      0.987,
+      0.943
+     ]
+    }
+   }
+  ]
+ },
+ "hockey-skirt-f": {
+  "fabric": "knit",
+  "parts": [
+   {
+    "role": "top",
+    "shape": "raglan-tee",
+    "back": true,
+    "size": [
+     0.537,
+     0.776,
+     0.228
+    ]
+   },
+   {
+    "role": "bottom",
+    "shape": "skirt",
+    "back": true,
+    "size": [
+     0.284,
+     0.398,
+     0.278
+    ],
+    "worn": {
+     "tuck": 0.13,
+     "squeeze": [
+      0.999,
+      0.965
+     ]
+    }
+   }
+  ]
+ },
+ "hockey-skirt-g": {
+  "fabric": "knit",
+  "parts": [
+   {
+    "role": "top",
+    "shape": "raglan-tee",
+    "back": true,
+    "size": [
+     0.537,
+     0.776,
+     0.228
+    ]
+   },
+   {
+    "role": "bottom",
+    "shape": "skirt",
+    "back": true,
+    "size": [
+     0.284,
+     0.398,
+     0.278
+    ],
+    "worn": {
+     "tuck": 0.13,
+     "squeeze": [
+      0.999,
+      0.965
+     ]
+    }
+   }
+  ]
+ },
+ "soccer-a": {
+  "fabric": "mesh",
+  "parts": [
+   {
+    "role": "top",
+    "shape": "mandarin-tee",
+    "back": true,
+    "size": [
+     0.535,
+     0.834,
+     0.236
+    ]
+   },
+   {
+    "role": "bottom",
+    "shape": "short",
+    "back": true,
+    "size": [
+     0.35,
+     0.442,
+     0.187
+    ],
+    "worn": {
+     "tuck": 0.15,
+     "squeeze": [
+      0.784,
+      1
+     ]
+    }
+   }
+  ]
+ },
+ "soccer-b": {
+  "fabric": "mesh",
+  "parts": [
+   {
+    "role": "top",
+    "shape": "mandarin-tee",
+    "back": true,
+    "size": [
+     0.535,
+     0.834,
+     0.236
+    ]
+   },
+   {
+    "role": "bottom",
+    "shape": "short",
+    "back": true,
+    "size": [
+     0.35,
+     0.442,
+     0.187
+    ],
+    "worn": {
+     "tuck": 0.15,
+     "squeeze": [
+      0.784,
+      1
+     ]
+    }
+   }
+  ]
+ },
+ "soccer-c": {
+  "fabric": "mesh",
+  "parts": [
+   {
+    "role": "top",
+    "shape": "mandarin-tee",
+    "back": true,
+    "size": [
+     0.535,
+     0.834,
+     0.236
+    ]
+   },
+   {
+    "role": "bottom",
+    "shape": "short",
+    "back": true,
+    "size": [
+     0.35,
+     0.442,
+     0.187
+    ],
+    "worn": {
+     "tuck": 0.15,
+     "squeeze": [
+      0.784,
+      1
+     ]
+    }
+   }
+  ]
+ },
+ "soccer-d": {
+  "fabric": "mesh",
+  "parts": [
+   {
+    "role": "top",
+    "shape": "mandarin-tee",
+    "back": true,
+    "size": [
+     0.535,
+     0.834,
+     0.236
+    ]
+   },
+   {
+    "role": "bottom",
+    "shape": "short",
+    "back": true,
+    "size": [
+     0.35,
+     0.442,
+     0.187
+    ],
+    "worn": {
+     "tuck": 0.15,
+     "squeeze": [
+      0.784,
+      1
+     ]
+    }
+   }
+  ]
+ },
+ "soccer-e": {
+  "fabric": "mesh",
+  "parts": [
+   {
+    "role": "top",
+    "shape": "mandarin-tee",
+    "back": true,
+    "size": [
+     0.535,
+     0.834,
+     0.236
+    ]
+   },
+   {
+    "role": "bottom",
+    "shape": "short",
+    "back": true,
+    "size": [
+     0.35,
+     0.442,
+     0.187
+    ],
+    "worn": {
+     "tuck": 0.15,
+     "squeeze": [
+      0.784,
+      1
+     ]
+    }
+   }
+  ]
+ },
+ "soccer-f": {
+  "fabric": "mesh",
+  "parts": [
+   {
+    "role": "top",
+    "shape": "mandarin-tee",
+    "back": true,
+    "size": [
+     0.535,
+     0.834,
+     0.236
+    ]
+   },
+   {
+    "role": "bottom",
+    "shape": "short",
+    "back": true,
+    "size": [
+     0.35,
+     0.442,
+     0.187
+    ],
+    "worn": {
+     "tuck": 0.15,
+     "squeeze": [
+      0.784,
+      1
+     ]
+    }
+   }
+  ]
+ },
+ "soccer-g": {
+  "fabric": "mesh",
+  "parts": [
+   {
+    "role": "top",
+    "shape": "mandarin-tee",
+    "back": true,
+    "size": [
+     0.535,
+     0.834,
+     0.236
+    ]
+   },
+   {
+    "role": "bottom",
+    "shape": "short",
+    "back": true,
+    "size": [
+     0.35,
+     0.442,
+     0.187
+    ],
+    "worn": {
+     "tuck": 0.15,
+     "squeeze": [
+      0.784,
+      1
+     ]
+    }
+   }
+  ]
+ },
+ "track-a": {
+  "fabric": "mesh",
+  "parts": [
+   {
+    "role": "top",
+    "shape": "sleeveless",
+    "back": true,
+    "size": [
+     0.341,
+     0.783,
+     0.238
+    ]
+   },
+   {
+    "role": "bottom",
+    "shape": "short",
+    "back": false,
+    "size": [
+     0.35,
+     0.442,
+     0.187
+    ],
+    "worn": {
+     "tuck": 0.15,
+     "squeeze": [
+      0.797,
+      1
+     ]
+    }
+   }
+  ]
+ },
+ "track-b": {
+  "fabric": "mesh",
+  "parts": [
+   {
+    "role": "top",
+    "shape": "sleeveless",
+    "back": true,
+    "size": [
+     0.341,
+     0.783,
+     0.238
+    ]
+   },
+   {
+    "role": "bottom",
+    "shape": "short",
+    "back": false,
+    "size": [
+     0.35,
+     0.442,
+     0.187
+    ],
+    "worn": {
+     "tuck": 0.15,
+     "squeeze": [
+      0.797,
+      1
+     ]
+    }
+   }
+  ]
+ },
+ "track-c": {
+  "fabric": "mesh",
+  "parts": [
+   {
+    "role": "top",
+    "shape": "sleeveless",
+    "back": true,
+    "size": [
+     0.341,
+     0.783,
+     0.238
+    ]
+   },
+   {
+    "role": "bottom",
+    "shape": "short",
+    "back": false,
+    "size": [
+     0.35,
+     0.442,
+     0.187
+    ],
+    "worn": {
+     "tuck": 0.15,
+     "squeeze": [
+      0.797,
+      1
+     ]
+    }
+   }
+  ]
+ },
+ "track-d": {
+  "fabric": "mesh",
+  "parts": [
+   {
+    "role": "top",
+    "shape": "crew-tee",
+    "back": true,
+    "size": [
+     0.53,
+     0.727,
+     0.219
+    ]
+   },
+   {
+    "role": "bottom",
+    "shape": "short",
+    "back": false,
+    "size": [
+     0.35,
+     0.442,
+     0.187
+    ],
+    "worn": {
+     "tuck": 0.15,
+     "squeeze": [
+      0.781,
+      1
+     ]
+    }
+   }
+  ]
+ },
+ "track-e": {
+  "fabric": "mesh",
+  "parts": [
+   {
+    "role": "top",
+    "shape": "sleeveless",
+    "back": true,
+    "size": [
+     0.341,
+     0.783,
+     0.238
+    ]
+   },
+   {
+    "role": "bottom",
+    "shape": "short",
+    "back": false,
+    "size": [
+     0.35,
+     0.442,
+     0.187
+    ],
+    "worn": {
+     "tuck": 0.15,
+     "squeeze": [
+      0.797,
+      1
+     ]
+    }
+   }
+  ]
+ },
+ "track-f": {
+  "fabric": "mesh",
+  "parts": [
+   {
+    "role": "top",
+    "shape": "sleeveless",
+    "back": true,
+    "size": [
+     0.341,
+     0.783,
+     0.238
+    ]
+   },
+   {
+    "role": "bottom",
+    "shape": "short",
+    "back": false,
+    "size": [
+     0.35,
+     0.442,
+     0.187
+    ],
+    "worn": {
+     "tuck": 0.15,
+     "squeeze": [
+      0.797,
+      1
+     ]
+    }
+   }
+  ]
+ },
+ "track-g": {
+  "fabric": "mesh",
+  "parts": [
+   {
+    "role": "top",
+    "shape": "sleeveless",
+    "back": true,
+    "size": [
+     0.341,
+     0.783,
+     0.238
+    ]
+   },
+   {
+    "role": "bottom",
+    "shape": "short",
+    "back": false,
+    "size": [
+     0.35,
+     0.442,
+     0.187
+    ],
+    "worn": {
+     "tuck": 0.15,
+     "squeeze": [
+      0.797,
+      1
+     ]
+    }
+   }
+  ]
+ },
+ "training-a": {
+  "fabric": "knit",
+  "parts": [
+   {
+    "role": "top",
+    "shape": "crew-tee",
+    "back": true,
+    "size": [
+     0.53,
+     0.727,
+     0.219
+    ]
+   },
+   {
+    "role": "bottom",
+    "shape": "training-short",
+    "back": true,
+    "size": [
+     0.317,
+     0.537,
+     0.175
+    ],
+    "worn": {
+     "tuck": 0.15,
+     "squeeze": [
+      0.889,
+      1
+     ]
+    }
+   }
+  ]
+ },
+ "training-b": {
+  "fabric": "knit",
+  "parts": [
+   {
+    "role": "top",
+    "shape": "raglan-tee",
+    "back": true,
+    "size": [
+     0.537,
+     0.776,
+     0.228
+    ]
+   },
+   {
+    "role": "bottom",
+    "shape": "training-short",
+    "back": true,
+    "size": [
+     0.317,
+     0.537,
+     0.175
+    ],
+    "worn": {
+     "tuck": 0.15,
+     "squeeze": [
+      0.918,
+      1
+     ]
+    }
+   }
+  ]
+ },
+ "training-c": {
+  "fabric": "knit",
+  "parts": [
+   {
+    "role": "top",
+    "shape": "crew-tee",
+    "back": true,
+    "size": [
+     0.53,
+     0.727,
+     0.219
+    ]
+   },
+   {
+    "role": "bottom",
+    "shape": "training-short",
+    "back": true,
+    "size": [
+     0.317,
+     0.537,
+     0.175
+    ],
+    "worn": {
+     "tuck": 0.15,
+     "squeeze": [
+      0.889,
+      1
+     ]
+    }
+   }
+  ]
+ },
+ "training-d": {
+  "fabric": "knit",
+  "parts": [
+   {
+    "role": "top",
+    "shape": "sleeveless",
+    "back": true,
+    "size": [
+     0.341,
+     0.783,
+     0.238
+    ]
+   },
+   {
+    "role": "bottom",
+    "shape": "training-short",
+    "back": true,
+    "size": [
+     0.317,
+     0.537,
+     0.175
+    ],
+    "worn": {
+     "tuck": 0.15,
+     "squeeze": [
+      0.906,
+      1
+     ]
+    }
+   }
+  ]
+ },
+ "training-e": {
+  "fabric": "knit",
+  "parts": [
+   {
+    "role": "top",
+    "shape": "crew-tee",
+    "back": true,
+    "size": [
+     0.53,
+     0.727,
+     0.219
+    ]
+   },
+   {
+    "role": "bottom",
+    "shape": "training-short",
+    "back": true,
+    "size": [
+     0.317,
+     0.537,
+     0.175
+    ],
+    "worn": {
+     "tuck": 0.15,
+     "squeeze": [
+      0.889,
+      1
+     ]
+    }
+   }
+  ]
+ },
+ "training-f": {
+  "fabric": "knit",
+  "parts": [
+   {
+    "role": "top",
+    "shape": "crew-tee",
+    "back": true,
+    "size": [
+     0.53,
+     0.727,
+     0.219
+    ]
+   },
+   {
+    "role": "bottom",
+    "shape": "training-short",
+    "back": true,
+    "size": [
+     0.317,
+     0.537,
+     0.175
+    ],
+    "worn": {
+     "tuck": 0.15,
+     "squeeze": [
+      0.889,
+      1
+     ]
+    }
+   }
+  ]
+ },
+ "fleece-a": {
+  "fabric": "fleece",
+  "parts": [
+   {
+    "role": "top",
+    "shape": "zip-jacket",
+    "back": true,
+    "size": [
+     0.427,
+     0.765,
+     0.199
+    ]
+   }
+  ]
+ },
+ "fleece-b": {
+  "fabric": "fleece",
+  "parts": [
+   {
+    "role": "top",
+    "shape": "zip-jacket",
+    "back": true,
+    "size": [
+     0.427,
+     0.765,
+     0.199
+    ]
+   }
+  ]
+ },
+ "fleece-c": {
+  "fabric": "fleece",
+  "parts": [
+   {
+    "role": "top",
+    "shape": "zip-jacket",
+    "back": true,
+    "size": [
+     0.427,
+     0.765,
+     0.199
+    ]
+   }
+  ]
+ },
+ "fleece-d": {
+  "fabric": "fleece",
+  "parts": [
+   {
+    "role": "top",
+    "shape": "zip-jacket",
+    "back": true,
+    "size": [
+     0.427,
+     0.765,
+     0.199
+    ]
+   }
+  ]
+ },
+ "fleece-e": {
+  "fabric": "fleece",
+  "parts": [
+   {
+    "role": "top",
+    "shape": "pullover",
+    "back": true,
+    "size": [
+     0.394,
+     0.724,
+     0.205
+    ]
+   }
+  ]
+ },
+ "fleece-f": {
+  "fabric": "fleece",
+  "parts": [
+   {
+    "role": "top",
+    "shape": "pullover",
+    "back": true,
+    "size": [
+     0.394,
+     0.724,
+     0.205
+    ]
+   }
+  ]
+ },
+ "fleece-g": {
+  "fabric": "fleece",
+  "parts": [
+   {
+    "role": "top",
+    "shape": "pullover",
+    "back": true,
+    "size": [
+     0.394,
+     0.724,
+     0.205
+    ]
+   }
+  ]
+ },
+ "fleece-h": {
+  "fabric": "fleece",
+  "parts": [
+   {
+    "role": "top",
+    "shape": "pullover",
+    "back": true,
+    "size": [
+     0.394,
+     0.724,
+     0.205
+    ]
+   }
+  ]
+ },
+ "fleece-i": {
+  "fabric": "fleece",
+  "parts": [
+   {
+    "role": "top",
+    "shape": "pullover",
+    "back": true,
+    "size": [
+     0.394,
+     0.724,
+     0.205
+    ]
+   }
+  ]
+ },
+ "hoody-a": {
+  "fabric": "fleece",
+  "parts": [
+   {
+    "role": "top",
+    "shape": "hoody",
+    "back": true,
+    "size": [
+     0.395,
+     0.883,
+     0.195
+    ]
+   }
+  ]
+ },
+ "hoody-b": {
+  "fabric": "fleece",
+  "parts": [
+   {
+    "role": "top",
+    "shape": "hoody",
+    "back": true,
+    "size": [
+     0.395,
+     0.883,
+     0.195
+    ]
+   }
+  ]
+ },
+ "hoody-c": {
+  "fabric": "fleece",
+  "parts": [
+   {
+    "role": "top",
+    "shape": "hoody",
+    "back": true,
+    "size": [
+     0.395,
+     0.883,
+     0.195
+    ]
+   }
+  ]
+ },
+ "hoody-d": {
+  "fabric": "fleece",
+  "parts": [
+   {
+    "role": "top",
+    "shape": "hoody",
+    "back": true,
+    "size": [
+     0.395,
+     0.883,
+     0.195
+    ]
+   },
+   {
+    "role": "bottom",
+    "shape": "pant",
+    "back": true,
+    "size": [
+     0.32,
+     1.15,
+     0.157
+    ],
+    "worn": {
+     "tuck": 0.17,
+     "squeeze": [
+      1,
+      1
+     ]
+    }
+   }
+  ]
+ },
+ "polo-a": {
+  "fabric": "pique",
+  "parts": [
+   {
+    "role": "top",
+    "shape": "polo",
+    "back": true,
+    "size": [
+     0.516,
+     0.795,
+     0.221
+    ]
+   }
+  ]
+ },
+ "polo-b": {
+  "fabric": "pique",
+  "parts": [
+   {
+    "role": "top",
+    "shape": "mandarin-tee",
+    "back": true,
+    "size": [
+     0.535,
+     0.834,
+     0.236
+    ]
+   }
+  ]
+ },
+ "polo-c": {
+  "fabric": "pique",
+  "parts": [
+   {
+    "role": "top",
+    "shape": "mandarin-tee",
+    "back": true,
+    "size": [
+     0.535,
+     0.834,
+     0.236
+    ]
+   }
+  ]
+ },
+ "polo-d": {
+  "fabric": "pique",
+  "parts": [
+   {
+    "role": "top",
+    "shape": "mandarin-tee",
+    "back": true,
+    "size": [
+     0.535,
+     0.834,
+     0.236
+    ]
+   }
+  ]
+ },
+ "polo-e": {
+  "fabric": "pique",
+  "parts": [
+   {
+    "role": "top",
+    "shape": "mandarin-tee",
+    "back": true,
+    "size": [
+     0.535,
+     0.834,
+     0.236
+    ]
+   }
+  ]
+ },
+ "polo-f": {
+  "fabric": "pique",
+  "parts": [
+   {
+    "role": "top",
+    "shape": "mandarin-tee",
+    "back": true,
+    "size": [
+     0.535,
+     0.834,
+     0.236
+    ]
+   }
+  ]
+ },
+ "tracksuit-a": {
+  "fabric": "knit",
+  "parts": [
+   {
+    "role": "top",
+    "shape": "zip-jacket",
+    "back": true,
+    "size": [
+     0.427,
+     0.765,
+     0.199
+    ]
+   },
+   {
+    "role": "bottom",
+    "shape": "pant",
+    "back": true,
+    "size": [
+     0.32,
+     1.15,
+     0.157
+    ],
+    "worn": {
+     "tuck": 0.17,
+     "squeeze": [
+      1,
+      1
+     ]
+    }
+   }
+  ]
+ },
+ "tracksuit-b": {
+  "fabric": "knit",
+  "parts": [
+   {
+    "role": "top",
+    "shape": "hoody",
+    "back": true,
+    "size": [
+     0.395,
+     0.883,
+     0.195
+    ]
+   },
+   {
+    "role": "bottom",
+    "shape": "pant",
+    "back": true,
+    "size": [
+     0.32,
+     1.15,
+     0.157
+    ],
+    "worn": {
+     "tuck": 0.17,
+     "squeeze": [
+      1,
+      1
+     ]
+    }
+   }
+  ]
+ },
+ "tracksuit-c": {
+  "fabric": "knit",
+  "parts": [
+   {
+    "role": "top",
+    "shape": "zip-jacket",
+    "back": true,
+    "size": [
+     0.427,
+     0.765,
+     0.199
+    ]
+   },
+   {
+    "role": "bottom",
+    "shape": "pant",
+    "back": true,
+    "size": [
+     0.32,
+     1.15,
+     0.157
+    ],
+    "worn": {
+     "tuck": 0.17,
+     "squeeze": [
+      1,
+      1
+     ]
+    }
+   }
+  ]
+ },
+ "tracksuit-d": {
+  "fabric": "knit",
+  "parts": [
+   {
+    "role": "top",
+    "shape": "zip-jacket",
+    "back": true,
+    "size": [
+     0.427,
+     0.765,
+     0.199
+    ]
+   },
+   {
+    "role": "bottom",
+    "shape": "pant",
+    "back": true,
+    "size": [
+     0.32,
+     1.15,
+     0.157
+    ],
+    "worn": {
+     "tuck": 0.17,
+     "squeeze": [
+      1,
+      1
+     ]
+    }
+   }
+  ]
+ },
+ "tracksuit-e": {
+  "fabric": "knit",
+  "parts": [
+   {
+    "role": "top",
+    "shape": "zip-jacket",
+    "back": true,
+    "size": [
+     0.427,
+     0.765,
+     0.199
+    ]
+   },
+   {
+    "role": "bottom",
+    "shape": "pant",
+    "back": true,
+    "size": [
+     0.32,
+     1.15,
+     0.157
+    ],
+    "worn": {
+     "tuck": 0.17,
+     "squeeze": [
+      1,
+      1
+     ]
+    }
+   }
+  ]
+ },
+ "tracksuit-f": {
+  "fabric": "knit",
+  "parts": [
+   {
+    "role": "top",
+    "shape": "zip-jacket",
+    "back": true,
+    "size": [
+     0.427,
+     0.765,
+     0.199
+    ]
+   },
+   {
+    "role": "bottom",
+    "shape": "pant",
+    "back": true,
+    "size": [
+     0.32,
+     1.15,
+     0.157
+    ],
+    "worn": {
+     "tuck": 0.17,
+     "squeeze": [
+      1,
+      1
+     ]
+    }
+   }
+  ]
+ },
+ "wind-full-a": {
+  "fabric": "woven",
+  "parts": [
+   {
+    "role": "top",
+    "shape": "wind-jacket",
+    "back": true,
+    "size": [
+     0.405,
+     0.743,
+     0.189
+    ]
+   }
+  ]
+ },
+ "wind-full-b": {
+  "fabric": "woven",
+  "parts": [
+   {
+    "role": "top",
+    "shape": "wind-jacket",
+    "back": true,
+    "size": [
+     0.405,
+     0.743,
+     0.189
+    ]
+   }
+  ]
+ },
+ "wind-full-c": {
+  "fabric": "woven",
+  "parts": [
+   {
+    "role": "top",
+    "shape": "wind-jacket",
+    "back": true,
+    "size": [
+     0.405,
+     0.743,
+     0.189
+    ]
+   }
+  ]
+ },
+ "wind-full-d": {
+  "fabric": "woven",
+  "parts": [
+   {
+    "role": "top",
+    "shape": "wind-jacket",
+    "back": true,
+    "size": [
+     0.405,
+     0.743,
+     0.189
+    ]
+   }
+  ]
+ },
+ "wind-half-a": {
+  "fabric": "woven",
+  "parts": [
+   {
+    "role": "top",
+    "shape": "wind-jacket-short",
+    "back": true,
+    "size": [
+     0.548,
+     0.737,
+     0.192
+    ]
+   }
+  ]
+ },
+ "wind-half-b": {
+  "fabric": "woven",
+  "parts": [
+   {
+    "role": "top",
+    "shape": "wind-jacket-short",
+    "back": true,
+    "size": [
+     0.548,
+     0.737,
+     0.192
+    ]
+   }
+  ]
+ },
+ "wind-half-c": {
+  "fabric": "woven",
+  "parts": [
+   {
+    "role": "top",
+    "shape": "wind-jacket-short",
+    "back": true,
+    "size": [
+     0.548,
+     0.737,
+     0.192
+    ]
+   }
+  ]
+ },
+ "wind-half-d": {
+  "fabric": "woven",
+  "parts": [
+   {
+    "role": "top",
+    "shape": "wind-jacket-short",
+    "back": true,
+    "size": [
+     0.548,
+     0.737,
+     0.192
+    ]
+   }
+  ]
+ },
+ "cap-a": {
+  "fabric": "woven",
+  "parts": [
+   {
+    "role": "top",
+    "shape": "cap",
+    "back": true,
+    "size": [
+     0.166,
+     0.153,
+     0.287
+    ]
+   }
+  ]
+ },
+ "cap-b": {
+  "fabric": "woven",
+  "parts": [
+   {
+    "role": "top",
+    "shape": "cap",
+    "back": true,
+    "size": [
+     0.166,
+     0.153,
+     0.287
+    ]
+   }
+  ]
+ },
+ "cap-c": {
+  "fabric": "woven",
+  "parts": [
+   {
+    "role": "top",
+    "shape": "cap",
+    "back": true,
+    "size": [
+     0.166,
+     0.153,
+     0.287
+    ]
+   }
+  ]
+ },
+ "cap-d": {
+  "fabric": "woven",
+  "parts": [
+   {
+    "role": "top",
+    "shape": "cap",
+    "back": true,
+    "size": [
+     0.166,
+     0.153,
+     0.287
+    ]
+   }
+  ]
+ },
+ "cap-e": {
+  "fabric": "woven",
+  "parts": [
+   {
+    "role": "top",
+    "shape": "cap",
+    "back": true,
+    "size": [
+     0.166,
+     0.153,
+     0.287
+    ]
+   }
+  ]
+ },
+ "cap-f": {
+  "fabric": "woven",
+  "parts": [
+   {
+    "role": "top",
+    "shape": "cap",
+    "back": true,
+    "size": [
+     0.166,
+     0.153,
+     0.287
+    ]
+   }
+  ]
+ },
+ "socks-a": {
+  "fabric": "knit",
+  "parts": [
+   {
+    "role": "top",
+    "shape": "sock",
+    "back": false,
+    "size": [
+     0.346,
+     0.347,
+     0.089
+    ]
+   }
+  ]
+ }
+}

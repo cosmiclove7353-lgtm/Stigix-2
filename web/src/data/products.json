@@ -1,0 +1,2687 @@
+[
+ {
+  "slug": "bpsp-1",
+  "name": "Baseball Jersey-A",
+  "key": "baseball-jersey-a",
+  "cats": [
+   "playing-jersey"
+  ],
+  "type": "Jersey",
+  "views": [
+   "Front",
+   "Back"
+  ],
+  "back": true,
+  "colours": [
+   "Yellow",
+   "Navy Blue"
+  ],
+  "spec": [
+   "Custom made.",
+   "Different fabrics and color options are available.",
+   "Sizes available: Small, Medium, Large, XL, XXL, XXXL."
+  ],
+  "sized": true
+ },
+ {
+  "slug": "bpsp-10",
+  "name": "Baseball Jersey-B",
+  "key": "baseball-jersey-b",
+  "cats": [
+   "playing-jersey"
+  ],
+  "type": "Jersey",
+  "views": [
+   "Front",
+   "Back"
+  ],
+  "back": true,
+  "colours": [
+   "Red"
+  ],
+  "spec": [
+   "Custom made.",
+   "Different fabrics and color options are available.",
+   "Sizes available: Small, Medium, Large, XL, XXL, XXXL."
+  ],
+  "sized": true
+ },
+ {
+  "slug": "bpsp-11",
+  "name": "Baseball Jersey-C",
+  "key": "baseball-jersey-c",
+  "cats": [
+   "playing-jersey"
+  ],
+  "type": "Jersey",
+  "views": [
+   "Front",
+   "Back"
+  ],
+  "back": true,
+  "colours": [
+   "Black"
+  ],
+  "spec": [
+   "Custom made.",
+   "Different fabrics and color options are available.",
+   "Sizes available: Small, Medium, Large, XL, XXL, XXXL."
+  ],
+  "sized": true
+ },
+ {
+  "slug": "bpsp-12",
+  "name": "Baseball Jersey-D",
+  "key": "baseball-jersey-d",
+  "cats": [
+   "playing-jersey"
+  ],
+  "type": "Jersey",
+  "views": [
+   "Front",
+   "Back"
+  ],
+  "back": true,
+  "colours": [
+   "Yellow"
+  ],
+  "spec": [
+   "Custom made.",
+   "Different fabrics and color options are available.",
+   "Sizes available: Small, Medium, Large, XL, XXL, XXXL."
+  ],
+  "sized": true
+ },
+ {
+  "slug": "bpsp-13",
+  "name": "Baseball Jersey-E",
+  "key": "baseball-jersey-e",
+  "cats": [
+   "playing-jersey"
+  ],
+  "type": "Jersey",
+  "views": [
+   "Front",
+   "Back"
+  ],
+  "back": true,
+  "colours": [
+   "Grey"
+  ],
+  "spec": [
+   "Custom made.",
+   "Different fabrics and color options are available.",
+   "Sizes available: Small, Medium, Large, XL, XXL, XXXL."
+  ],
+  "sized": true
+ },
+ {
+  "slug": "bpsp-14",
+  "name": "Baseball Jersey-F",
+  "key": "baseball-jersey-f",
+  "cats": [
+   "playing-jersey"
+  ],
+  "type": "Jersey",
+  "views": [
+   "Front",
+   "Back"
+  ],
+  "back": true,
+  "colours": [
+   "Grey"
+  ],
+  "spec": [
+   "Custom made.",
+   "Different fabrics and color options are available.",
+   "Sizes available: Small, Medium, Large, XL, XXL, XXXL."
+  ],
+  "sized": true
+ },
+ {
+  "slug": "bpsp-2",
+  "name": "Baseball Jersey-G",
+  "key": "baseball-jersey-g",
+  "cats": [
+   "playing-jersey"
+  ],
+  "type": "Jersey",
+  "views": [
+   "Front",
+   "Back"
+  ],
+  "back": true,
+  "colours": [
+   "Light Green",
+   "Yellow"
+  ],
+  "spec": [
+   "Custom made.",
+   "Different fabrics and color options are available.",
+   "Sizes available: Small, Medium, Large, XL, XXL, XXXL."
+  ],
+  "sized": true
+ },
+ {
+  "slug": "bpsp-3",
+  "name": "Baseball Jersey-H",
+  "key": "baseball-jersey-h",
+  "cats": [
+   "playing-jersey"
+  ],
+  "type": "Jersey",
+  "views": [
+   "Front",
+   "Back"
+  ],
+  "back": true,
+  "colours": [
+   "Pure White"
+  ],
+  "spec": [
+   "Custom made.",
+   "Different fabrics and color options are available.",
+   "Sizes available: Small, Medium, Large, XL, XXL, XXXL."
+  ],
+  "sized": true
+ },
+ {
+  "slug": "bpsp-4",
+  "name": "Baseball Jersey-I",
+  "key": "baseball-jersey-i",
+  "cats": [
+   "playing-jersey"
+  ],
+  "type": "Jersey",
+  "views": [
+   "Front",
+   "Back"
+  ],
+  "back": true,
+  "colours": [
+   "Royal Blue",
+   "Pure White"
+  ],
+  "spec": [
+   "Custom made.",
+   "Different fabrics and color options are available.",
+   "Sizes available: Small, Medium, Large, XL, XXL, XXXL."
+  ],
+  "sized": true
+ },
+ {
+  "slug": "bpsp-5",
+  "name": "Baseball T-Shirt-J",
+  "key": "baseball-jersey-j",
+  "cats": [
+   "playing-jersey"
+  ],
+  "type": "Jersey",
+  "views": [
+   "Front",
+   "Back"
+  ],
+  "back": true,
+  "colours": [
+   "Navy Blue"
+  ],
+  "spec": [
+   "Custom made.",
+   "Different fabrics and color options are available.",
+   "Sizes available: Small, Medium, Large, XL, XXL, XXXL."
+  ],
+  "sized": true
+ },
+ {
+  "slug": "bpsp-6",
+  "name": "Baseball T-Shirt-K",
+  "key": "baseball-jersey-k",
+  "cats": [
+   "playing-jersey"
+  ],
+  "type": "Jersey",
+  "views": [
+   "Front",
+   "Back"
+  ],
+  "back": true,
+  "colours": [
+   "Grey"
+  ],
+  "spec": [
+   "Custom made.",
+   "Different fabrics and color options are available.",
+   "Sizes available: Small, Medium, Large, XL, XXL, XXXL."
+  ],
+  "sized": true
+ },
+ {
+  "slug": "bpsp-7",
+  "name": "Baseball T-Shirt-L",
+  "key": "baseball-jersey-l",
+  "cats": [
+   "playing-jersey"
+  ],
+  "type": "Jersey",
+  "views": [
+   "Front",
+   "Back"
+  ],
+  "back": true,
+  "colours": [
+   "Red"
+  ],
+  "spec": [
+   "Custom made.",
+   "Different fabrics and color options are available.",
+   "Sizes available: Small, Medium, Large, XL, XXL, XXXL."
+  ],
+  "sized": true
+ },
+ {
+  "slug": "baseball-t-shirt-m",
+  "name": "Baseball T-Shirt-M",
+  "key": "baseball-jersey-m",
+  "cats": [
+   "playing-jersey"
+  ],
+  "type": "Jersey",
+  "views": [
+   "Front",
+   "Back"
+  ],
+  "back": true,
+  "colours": [
+   "Royal Blue"
+  ],
+  "spec": [
+   "Custom made.",
+   "Different fabrics and color options are available.",
+   "Sizes available: Small, Medium, Large, XL, XXL, XXXL."
+  ],
+  "sized": true
+ },
+ {
+  "slug": "rna-series-4",
+  "name": "Baseball Pant White Matching Jersey-A",
+  "key": "baseball-pant-a",
+  "cats": [
+   "playing-pant"
+  ],
+  "type": "Pant",
+  "views": [
+   "Front",
+   "Back",
+   "Side"
+  ],
+  "back": true,
+  "colours": [
+   "Pure White"
+  ],
+  "spec": [
+   "Custom made.",
+   "100% polyester.",
+   "Sizes available: Small, Medium, Large, XL, XXL, XXXL."
+  ],
+  "sized": true
+ },
+ {
+  "slug": "baseball-pant-white-b",
+  "name": "Baseball Pant White-B",
+  "key": "baseball-pant-b",
+  "cats": [
+   "playing-pant"
+  ],
+  "type": "Pant",
+  "views": [
+   "Front",
+   "Back",
+   "Side"
+  ],
+  "back": true,
+  "colours": [
+   "Off White"
+  ],
+  "spec": [
+   "Custom made.",
+   "100% polyester.",
+   "Sizes available: Small, Medium, Large, XL, XXL, XXXL."
+  ],
+  "sized": true
+ },
+ {
+  "slug": "bpj-c",
+  "name": "Baseball Pant Grey Matching Jersey-C",
+  "key": "baseball-pant-c",
+  "cats": [
+   "playing-pant"
+  ],
+  "type": "Pant",
+  "views": [
+   "Front",
+   "Back",
+   "Side"
+  ],
+  "back": true,
+  "colours": [
+   "Grey"
+  ],
+  "spec": [
+   "Custom made.",
+   "100% polyester.",
+   "Sizes available: Small, Medium, Large, XL, XXL, XXXL."
+  ],
+  "sized": true
+ },
+ {
+  "slug": "baseball-pant-grey-d",
+  "name": "Baseball Pant Grey-D",
+  "key": "baseball-pant-d",
+  "cats": [
+   "playing-pant"
+  ],
+  "type": "Pant",
+  "views": [
+   "Front",
+   "Back",
+   "Side"
+  ],
+  "back": true,
+  "colours": [
+   "Grey"
+  ],
+  "spec": [
+   "Custom made.",
+   "100% polyester.",
+   "Sizes available: Small, Medium, Large, XL, XXL, XXXL."
+  ],
+  "sized": true
+ },
+ {
+  "slug": "bpss-1",
+  "name": "Basketball Jersey & Short-A",
+  "key": "basketball-a",
+  "cats": [
+   "play-shirt-short-basketball"
+  ],
+  "type": "Jersey & short",
+  "views": [
+   "Front",
+   "Back",
+   "Short front",
+   "Short side",
+   "Short back"
+  ],
+  "back": true,
+  "colours": [
+   "Maroon",
+   "Yellow"
+  ],
+  "spec": [
+   "Custom made.",
+   "Different fabrics and color options are available.",
+   "Sizes available: Small, Medium, Large, XL, XXL, XXXL."
+  ],
+  "sized": true
+ },
+ {
+  "slug": "bpss-2",
+  "name": "Basketball Jersey & Short-B",
+  "key": "basketball-b",
+  "cats": [
+   "play-shirt-short-basketball"
+  ],
+  "type": "Jersey & short",
+  "views": [
+   "Front",
+   "Back",
+   "Short front",
+   "Short side",
+   "Short back"
+  ],
+  "back": true,
+  "colours": [
+   "Navy Blue",
+   "Red"
+  ],
+  "spec": [
+   "Custom made.",
+   "Different fabrics and color options are available.",
+   "Sizes available: Small, Medium, Large, XL, XXL, XXXL."
+  ],
+  "sized": true
+ },
+ {
+  "slug": "bpss-3",
+  "name": "Basketball Jersey & Short-C",
+  "key": "basketball-c",
+  "cats": [
+   "play-shirt-short-basketball"
+  ],
+  "type": "Jersey & short",
+  "views": [
+   "Front",
+   "Back",
+   "Short front",
+   "Short side",
+   "Short back"
+  ],
+  "back": true,
+  "colours": [
+   "Red",
+   "Black"
+  ],
+  "spec": [
+   "Custom made.",
+   "Different fabrics and color options are available.",
+   "Sizes available: Small, Medium, Large, XL, XXL, XXXL."
+  ],
+  "sized": true
+ },
+ {
+  "slug": "bpss-4",
+  "name": "Basketball Jersey & Short-D",
+  "key": "basketball-d",
+  "cats": [
+   "play-shirt-short-basketball"
+  ],
+  "type": "Jersey & short",
+  "views": [
+   "Front",
+   "Back",
+   "Short front",
+   "Short side",
+   "Short back"
+  ],
+  "back": true,
+  "colours": [
+   "Black"
+  ],
+  "spec": [
+   "Custom made.",
+   "Different fabrics and color options are available.",
+   "Sizes available: Small, Medium, Large, XL, XXL, XXXL."
+  ],
+  "sized": true
+ },
+ {
+  "slug": "bpss-5",
+  "name": "Basketball Jersey & Short-E",
+  "key": "basketball-e",
+  "cats": [
+   "play-shirt-short-basketball"
+  ],
+  "type": "Jersey & short",
+  "views": [
+   "Front",
+   "Back",
+   "Short front",
+   "Short side",
+   "Short back"
+  ],
+  "back": true,
+  "colours": [
+   "Black"
+  ],
+  "spec": [
+   "Custom made.",
+   "Different fabrics and color options are available.",
+   "Sizes available: Small, Medium, Large, XL, XXL, XXXL."
+  ],
+  "sized": true
+ },
+ {
+  "slug": "bpss-6",
+  "name": "Basketball Jersey & Short-F",
+  "key": "basketball-f",
+  "cats": [
+   "play-shirt-short-basketball"
+  ],
+  "type": "Jersey & short",
+  "views": [
+   "Front",
+   "Back",
+   "Short front",
+   "Short side",
+   "Short back"
+  ],
+  "back": true,
+  "colours": [
+   "Yellow",
+   "Navy Blue"
+  ],
+  "spec": [
+   "Custom made.",
+   "Different fabrics and color options are available.",
+   "Sizes available: Small, Medium, Large, XL, XXL, XXXL."
+  ],
+  "sized": true
+ },
+ {
+  "slug": "bjs-g",
+  "name": "Basketball Jersey & Short-G",
+  "key": "basketball-g",
+  "cats": [
+   "play-shirt-short-basketball"
+  ],
+  "type": "Jersey & short",
+  "views": [
+   "Front",
+   "Back",
+   "Short front",
+   "Short side",
+   "Short back"
+  ],
+  "back": true,
+  "colours": [
+   "Red",
+   "Navy Blue"
+  ],
+  "spec": [
+   "Custom made.",
+   "Different fabrics and color options are available.",
+   "Sizes available: Small, Medium, Large, XL, XXL, XXXL."
+  ],
+  "sized": true
+ },
+ {
+  "slug": "bpss-8",
+  "name": "Basketball Jersey & Short-H",
+  "key": "basketball-h",
+  "cats": [
+   "play-shirt-short-basketball"
+  ],
+  "type": "Jersey & short",
+  "views": [
+   "Front",
+   "Back",
+   "Short front",
+   "Short side",
+   "Short back"
+  ],
+  "back": true,
+  "colours": [
+   "Yellow",
+   "Dark Yellow"
+  ],
+  "spec": [
+   "Custom made.",
+   "Different fabrics and color options are available.",
+   "Sizes available: Small, Medium, Large, XL, XXL, XXXL."
+  ],
+  "sized": true
+ },
+ {
+  "slug": "csp-a",
+  "name": "Cricket Shirt & Pant-A",
+  "key": "cricket-a",
+  "cats": [
+   "play-shirt-pant-cricket"
+  ],
+  "type": "Shirt & pant",
+  "views": [
+   "Front",
+   "Back",
+   "Pant front",
+   "Pant side",
+   "Pant back"
+  ],
+  "back": true,
+  "colours": [
+   "Light Blue",
+   "Grey",
+   "Black"
+  ],
+  "spec": [
+   "Custom made.",
+   "Different fabrics and color options are available.",
+   "Sizes available: Small, Medium, Large, XL, XXL, XXXL."
+  ],
+  "sized": true
+ },
+ {
+  "slug": "csp-b",
+  "name": "Cricket Shirt & Pant-B",
+  "key": "cricket-b",
+  "cats": [
+   "play-shirt-pant-cricket"
+  ],
+  "type": "Shirt & pant",
+  "views": [
+   "Front",
+   "Back",
+   "Pant front",
+   "Pant side",
+   "Pant back"
+  ],
+  "back": true,
+  "colours": [
+   "Navy Blue",
+   "Royal Blue",
+   "Light Blue"
+  ],
+  "spec": [
+   "Custom made.",
+   "Different fabrics and color options are available.",
+   "Sizes available: Small, Medium, Large, XL, XXL, XXXL."
+  ],
+  "sized": true
+ },
+ {
+  "slug": "csp-c",
+  "name": "Cricket Shirt & Pant-C",
+  "key": "cricket-c",
+  "cats": [
+   "play-shirt-pant-cricket"
+  ],
+  "type": "Shirt & pant",
+  "views": [
+   "Front",
+   "Back",
+   "Pant front",
+   "Pant side",
+   "Pant back"
+  ],
+  "back": true,
+  "colours": [
+   "Navy Blue",
+   "Light Blue"
+  ],
+  "spec": [
+   "Custom made.",
+   "Different fabrics and color options are available.",
+   "Sizes available: Small, Medium, Large, XL, XXL, XXXL."
+  ],
+  "sized": true
+ },
+ {
+  "slug": "csp-d",
+  "name": "Cricket Shirt & Pant-D",
+  "key": "cricket-d",
+  "cats": [
+   "play-shirt-pant-cricket"
+  ],
+  "type": "Shirt & pant",
+  "views": [
+   "Front",
+   "Back",
+   "Pant front",
+   "Pant side",
+   "Pant back"
+  ],
+  "back": true,
+  "colours": [
+   "Pure White"
+  ],
+  "spec": [
+   "Custom made.",
+   "Different fabrics and color options are available.",
+   "Sizes available: Small, Medium, Large, XL, XXL, XXXL."
+  ],
+  "sized": true
+ },
+ {
+  "slug": "csp-e",
+  "name": "Cricket Shirt & Pant-E",
+  "key": "cricket-e",
+  "cats": [
+   "play-shirt-pant-cricket"
+  ],
+  "type": "Shirt & pant",
+  "views": [
+   "Front",
+   "Back",
+   "Pant front",
+   "Pant side",
+   "Pant back"
+  ],
+  "back": true,
+  "colours": [
+   "Black",
+   "Grey"
+  ],
+  "spec": [
+   "Custom made.",
+   "Different fabrics and color options are available.",
+   "Sizes available: Small, Medium, Large, XL, XXL, XXXL."
+  ],
+  "sized": true
+ },
+ {
+  "slug": "csp-f",
+  "name": "Cricket Shirt & Pant-F",
+  "key": "cricket-f",
+  "cats": [
+   "play-shirt-pant-cricket"
+  ],
+  "type": "Shirt & pant",
+  "views": [
+   "Front",
+   "Back",
+   "Pant front",
+   "Pant side",
+   "Pant back"
+  ],
+  "back": true,
+  "colours": [
+   "Black",
+   "Red"
+  ],
+  "spec": [
+   "Custom made.",
+   "Different fabrics and color options are available.",
+   "Sizes available: Small, Medium, Large, XL, XXL, XXXL."
+  ],
+  "sized": true
+ },
+ {
+  "slug": "crpsp-6",
+  "name": "Cricket Shirt & Pant-G",
+  "key": "cricket-g",
+  "cats": [
+   "play-shirt-pant-cricket"
+  ],
+  "type": "Shirt & pant",
+  "views": [
+   "Front",
+   "Back",
+   "Pant front",
+   "Pant side",
+   "Pant back"
+  ],
+  "back": true,
+  "colours": [
+   "Navy Blue"
+  ],
+  "spec": [
+   "Custom made.",
+   "Different fabrics and color options are available.",
+   "Sizes available: Small, Medium, Large, XL, XXL, XXXL."
+  ],
+  "sized": true
+ },
+ {
+  "slug": "csp-h",
+  "name": "Cricket T-Shirt & Pant-H",
+  "key": "cricket-h",
+  "cats": [
+   "play-shirt-pant-cricket"
+  ],
+  "type": "Shirt & pant",
+  "views": [
+   "Front",
+   "Back",
+   "Pant front",
+   "Pant side",
+   "Pant back"
+  ],
+  "back": true,
+  "colours": [
+   "Navy Blue"
+  ],
+  "spec": [
+   "Custom made.",
+   "Different fabrics and color options are available.",
+   "Sizes available: Small, Medium, Large, XL, XXL, XXXL."
+  ],
+  "sized": true
+ },
+ {
+  "slug": "fhps-a",
+  "name": "Field Hockey Shirt & Short-A",
+  "key": "hockey-short-a",
+  "cats": [
+   "playing-shirt-short-field-hockey"
+  ],
+  "type": "Shirt & short",
+  "views": [
+   "Front",
+   "Back",
+   "Short front",
+   "Short back"
+  ],
+  "back": true,
+  "colours": [
+   "Black",
+   "Dark Yellow"
+  ],
+  "spec": [
+   "Custom made.",
+   "Different fabrics and color options are available.",
+   "Sizes available: Small, Medium, Large, XL, XXL, XXXL."
+  ],
+  "sized": true
+ },
+ {
+  "slug": "fhss-b",
+  "name": "Field Hockey Shirt & Short-B",
+  "key": "hockey-short-b",
+  "cats": [
+   "playing-shirt-short-field-hockey"
+  ],
+  "type": "Shirt & short",
+  "views": [
+   "Front",
+   "Back",
+   "Short front",
+   "Short back"
+  ],
+  "back": true,
+  "colours": [
+   "Black"
+  ],
+  "spec": [
+   "Custom made.",
+   "Different fabrics and color options are available.",
+   "Sizes available: Small, Medium, Large, XL, XXL, XXXL."
+  ],
+  "sized": true
+ },
+ {
+  "slug": "field-hockey-shirt-short-c",
+  "name": "Field Hockey Shirt & Short-C",
+  "key": "hockey-short-c",
+  "cats": [
+   "playing-shirt-short-field-hockey"
+  ],
+  "type": "Shirt & short",
+  "views": [
+   "Front",
+   "Back",
+   "Short front",
+   "Short back"
+  ],
+  "back": true,
+  "colours": [
+   "Orange",
+   "Black"
+  ],
+  "spec": [
+   "Custom made.",
+   "Different fabrics and color options are available.",
+   "Sizes available: Small, Medium, Large, XL, XXL, XXXL."
+  ],
+  "sized": true
+ },
+ {
+  "slug": "field-hockey-shirt-short-d",
+  "name": "Field Hockey Shirt & Short-D",
+  "key": "hockey-short-d",
+  "cats": [
+   "playing-shirt-short-field-hockey"
+  ],
+  "type": "Shirt & short",
+  "views": [
+   "Front",
+   "Back",
+   "Short front",
+   "Short back"
+  ],
+  "back": true,
+  "colours": [
+   "Black",
+   "Yellow"
+  ],
+  "spec": [
+   "Custom made.",
+   "Different fabrics and color options are available.",
+   "Sizes available: Small, Medium, Large, XL, XXL, XXXL."
+  ],
+  "sized": true
+ },
+ {
+  "slug": "field-hockey-shirt-short-e",
+  "name": "Field Hockey Shirt & Short-E",
+  "key": "hockey-short-e",
+  "cats": [
+   "playing-shirt-short-field-hockey"
+  ],
+  "type": "Shirt & short",
+  "views": [
+   "Front",
+   "Back",
+   "Short front",
+   "Short back"
+  ],
+  "back": true,
+  "colours": [
+   "Royal Blue"
+  ],
+  "spec": [
+   "Custom made.",
+   "Different fabrics and color options are available.",
+   "Sizes available: Small, Medium, Large, XL, XXL, XXXL."
+  ],
+  "sized": true
+ },
+ {
+  "slug": "field-hockey-shirt-short-f",
+  "name": "Field Hockey Shirt & Short-F",
+  "key": "hockey-short-f",
+  "cats": [
+   "playing-shirt-short-field-hockey"
+  ],
+  "type": "Shirt & short",
+  "views": [
+   "Front",
+   "Back",
+   "Short front",
+   "Short back"
+  ],
+  "back": true,
+  "colours": [
+   "Navy Blue"
+  ],
+  "spec": [
+   "Custom made.",
+   "Different fabrics and color options are available.",
+   "Sizes available: Small, Medium, Large, XL, XXL, XXXL."
+  ],
+  "sized": true
+ },
+ {
+  "slug": "field-hockey-shirt-short-g",
+  "name": "Field Hockey Shirt & Short-G",
+  "key": "hockey-short-g",
+  "cats": [
+   "playing-shirt-short-field-hockey"
+  ],
+  "type": "Shirt & short",
+  "views": [
+   "Front",
+   "Back",
+   "Short front",
+   "Short back"
+  ],
+  "back": true,
+  "colours": [
+   "Black",
+   "Red"
+  ],
+  "spec": [
+   "Custom made.",
+   "Different fabrics and color options are available.",
+   "Sizes available: Small, Medium, Large, XL, XXL, XXXL."
+  ],
+  "sized": true
+ },
+ {
+  "slug": "field-hockeyshirt-skirt-a",
+  "name": "Field Hockey Shirt & Skirt-A",
+  "key": "hockey-skirt-a",
+  "cats": [
+   "playing-shirt-skirt-field-hockey"
+  ],
+  "type": "Shirt & skirt",
+  "views": [
+   "Front",
+   "Back",
+   "Skirt front",
+   "Skirt back"
+  ],
+  "back": true,
+  "colours": [
+   "Black"
+  ],
+  "spec": [
+   "Custom made.",
+   "Different fabrics and color options are available.",
+   "Sizes available: Small, Medium, Large, XL, XXL, XXXL."
+  ],
+  "sized": true
+ },
+ {
+  "slug": "field-hockeyshirt-skirt-b",
+  "name": "Field Hockey Shirt & Skirt-B",
+  "key": "hockey-skirt-b",
+  "cats": [
+   "playing-shirt-skirt-field-hockey"
+  ],
+  "type": "Shirt & skirt",
+  "views": [
+   "Front",
+   "Back",
+   "Skirt front",
+   "Skirt back"
+  ],
+  "back": true,
+  "colours": [
+   "Black",
+   "Dark Green"
+  ],
+  "spec": [
+   "Custom made.",
+   "Different fabrics and color options are available.",
+   "Sizes available: Small, Medium, Large, XL, XXL, XXXL."
+  ],
+  "sized": true
+ },
+ {
+  "slug": "field-hockeyshirt-skirt-c",
+  "name": "Field Hockey Shirt & Skirt-C",
+  "key": "hockey-skirt-c",
+  "cats": [
+   "playing-shirt-skirt-field-hockey"
+  ],
+  "type": "Shirt & skirt",
+  "views": [
+   "Front",
+   "Back",
+   "Skirt front",
+   "Skirt back"
+  ],
+  "back": true,
+  "colours": [
+   "Orange",
+   "Black"
+  ],
+  "spec": [
+   "Custom made.",
+   "Different fabrics and color options are available.",
+   "Sizes available: Small, Medium, Large, XL, XXL, XXXL."
+  ],
+  "sized": true
+ },
+ {
+  "slug": "field-hockeyshirt-skirt-d",
+  "name": "Field Hockey Shirt & Skirt-D",
+  "key": "hockey-skirt-d",
+  "cats": [
+   "playing-shirt-skirt-field-hockey"
+  ],
+  "type": "Shirt & skirt",
+  "views": [
+   "Front",
+   "Back",
+   "Skirt front",
+   "Skirt back"
+  ],
+  "back": true,
+  "colours": [
+   "Royal Blue"
+  ],
+  "spec": [
+   "Custom made.",
+   "Different fabrics and color options are available.",
+   "Sizes available: Small, Medium, Large, XL, XXL, XXXL."
+  ],
+  "sized": true
+ },
+ {
+  "slug": "field-hockeyshirt-skirt-e",
+  "name": "Field Hockey Shirt & Skirt-E",
+  "key": "hockey-skirt-e",
+  "cats": [
+   "playing-shirt-skirt-field-hockey"
+  ],
+  "type": "Shirt & skirt",
+  "views": [
+   "Front",
+   "Back",
+   "Skirt front",
+   "Skirt back"
+  ],
+  "back": true,
+  "colours": [
+   "Navy Blue"
+  ],
+  "spec": [
+   "Custom made.",
+   "Different fabrics and color options are available.",
+   "Sizes available: Small, Medium, Large, XL, XXL, XXXL."
+  ],
+  "sized": true
+ },
+ {
+  "slug": "field-hockeyshirt-skirt-f",
+  "name": "Field Hockey Shirt & Skirt-F",
+  "key": "hockey-skirt-f",
+  "cats": [
+   "playing-shirt-skirt-field-hockey"
+  ],
+  "type": "Shirt & skirt",
+  "views": [
+   "Front",
+   "Back",
+   "Skirt front",
+   "Skirt back"
+  ],
+  "back": true,
+  "colours": [
+   "Black"
+  ],
+  "spec": [
+   "Custom made.",
+   "Different fabrics and color options are available.",
+   "Sizes available: Small, Medium, Large, XL, XXL, XXXL."
+  ],
+  "sized": true
+ },
+ {
+  "slug": "field-hockeyshirt-skirt-g",
+  "name": "Field Hockey Shirt & Skirt-G",
+  "key": "hockey-skirt-g",
+  "cats": [
+   "playing-shirt-skirt-field-hockey"
+  ],
+  "type": "Shirt & skirt",
+  "views": [
+   "Front",
+   "Back",
+   "Skirt front",
+   "Skirt back"
+  ],
+  "back": true,
+  "colours": [
+   "Black"
+  ],
+  "spec": [
+   "Custom made.",
+   "Different fabrics and color options are available.",
+   "Sizes available: Small, Medium, Large, XL, XXL, XXXL."
+  ],
+  "sized": true
+ },
+ {
+  "slug": "soccershirt-short-a",
+  "name": "Soccer Shirt & Short-A",
+  "key": "soccer-a",
+  "cats": [
+   "playing-shirt-short-soccer"
+  ],
+  "type": "Shirt & short",
+  "views": [
+   "Front",
+   "Back",
+   "Short front",
+   "Short back"
+  ],
+  "back": true,
+  "colours": [
+   "Dark Yellow",
+   "Maroon"
+  ],
+  "spec": [
+   "Custom made.",
+   "Different fabrics and color options are available.",
+   "Sizes available: Small, Medium, Large, XL, XXL, XXXL."
+  ],
+  "sized": true
+ },
+ {
+  "slug": "soccershirt-short-b",
+  "name": "Soccer Shirt & Short-B",
+  "key": "soccer-b",
+  "cats": [
+   "playing-shirt-short-soccer"
+  ],
+  "type": "Shirt & short",
+  "views": [
+   "Front",
+   "Back",
+   "Short front",
+   "Short back"
+  ],
+  "back": true,
+  "colours": [
+   "Black",
+   "Light Blue"
+  ],
+  "spec": [
+   "Custom made.",
+   "Different fabrics and color options are available.",
+   "Sizes available: Small, Medium, Large, XL, XXL, XXXL."
+  ],
+  "sized": true
+ },
+ {
+  "slug": "soccershirt-short-c",
+  "name": "Soccer Shirt & Short-C",
+  "key": "soccer-c",
+  "cats": [
+   "playing-shirt-short-soccer"
+  ],
+  "type": "Shirt & short",
+  "views": [
+   "Front",
+   "Back",
+   "Short front",
+   "Short back"
+  ],
+  "back": true,
+  "colours": [
+   "Yellow",
+   "Black",
+   "Dark Yellow"
+  ],
+  "spec": [
+   "Custom made.",
+   "Different fabrics and color options are available.",
+   "Sizes available: Small, Medium, Large, XL, XXL, XXXL."
+  ],
+  "sized": true
+ },
+ {
+  "slug": "soccershirt-short-d",
+  "name": "Soccer Shirt & Short-D",
+  "key": "soccer-d",
+  "cats": [
+   "playing-shirt-short-soccer"
+  ],
+  "type": "Shirt & short",
+  "views": [
+   "Front",
+   "Back",
+   "Short front",
+   "Short back"
+  ],
+  "back": true,
+  "colours": [
+   "Navy Blue",
+   "Red"
+  ],
+  "spec": [
+   "Custom made.",
+   "Different fabrics and color options are available.",
+   "Sizes available: Small, Medium, Large, XL, XXL, XXXL."
+  ],
+  "sized": true
+ },
+ {
+  "slug": "soccershirt-short-e",
+  "name": "Soccer Shirt & Short-E",
+  "key": "soccer-e",
+  "cats": [
+   "playing-shirt-short-soccer"
+  ],
+  "type": "Shirt & short",
+  "views": [
+   "Front",
+   "Back",
+   "Short front",
+   "Short back"
+  ],
+  "back": true,
+  "colours": [
+   "Black",
+   "Orange"
+  ],
+  "spec": [
+   "Custom made.",
+   "Different fabrics and color options are available.",
+   "Sizes available: Small, Medium, Large, XL, XXL, XXXL."
+  ],
+  "sized": true
+ },
+ {
+  "slug": "soccershirt-short-f",
+  "name": "Soccer Shirt & Short-F",
+  "key": "soccer-f",
+  "cats": [
+   "playing-shirt-short-soccer"
+  ],
+  "type": "Shirt & short",
+  "views": [
+   "Front",
+   "Back",
+   "Short front",
+   "Short back"
+  ],
+  "back": true,
+  "colours": [
+   "Navy Blue"
+  ],
+  "spec": [
+   "Custom made.",
+   "Different fabrics and color options are available.",
+   "Sizes available: Small, Medium, Large, XL, XXL, XXXL."
+  ],
+  "sized": true
+ },
+ {
+  "slug": "soccershirt-short-g",
+  "name": "Soccer Shirt & Short-G",
+  "key": "soccer-g",
+  "cats": [
+   "playing-shirt-short-soccer"
+  ],
+  "type": "Shirt & short",
+  "views": [
+   "Front",
+   "Back",
+   "Short front",
+   "Short back"
+  ],
+  "back": true,
+  "colours": [
+   "Navy Blue",
+   "Red"
+  ],
+  "spec": [
+   "Custom made.",
+   "Different fabrics and color options are available.",
+   "Sizes available: Small, Medium, Large, XL, XXL, XXXL."
+  ],
+  "sized": true
+ },
+ {
+  "slug": "track-and-fieldtop-bottom-a",
+  "name": "Track and Field Top & Bottom-A",
+  "key": "track-a",
+  "cats": [
+   "playing-shirt-short"
+  ],
+  "type": "Top & bottom",
+  "views": [
+   "Front",
+   "Back",
+   "Short",
+   "Fitted short"
+  ],
+  "back": true,
+  "colours": [
+   "Black"
+  ],
+  "spec": [
+   "Custom made.",
+   "Different fabrics and color options are available.",
+   "Sizes available: Small, Medium, Large, XL, XXL, XXXL."
+  ],
+  "sized": true
+ },
+ {
+  "slug": "track-and-fieldtop-bottom-b",
+  "name": "Track and Field Top & Bottom-B",
+  "key": "track-b",
+  "cats": [
+   "playing-shirt-short"
+  ],
+  "type": "Top & bottom",
+  "views": [
+   "Front",
+   "Back",
+   "Short",
+   "Fitted short"
+  ],
+  "back": true,
+  "colours": [
+   "Dark Green"
+  ],
+  "spec": [
+   "Custom made.",
+   "Different fabrics and color options are available.",
+   "Sizes available: Small, Medium, Large, XL, XXL, XXXL."
+  ],
+  "sized": true
+ },
+ {
+  "slug": "track-and-fieldtop-bottom-c",
+  "name": "Track and Field Top & Bottom-C",
+  "key": "track-c",
+  "cats": [
+   "playing-shirt-short"
+  ],
+  "type": "Top & bottom",
+  "views": [
+   "Front",
+   "Back",
+   "Short",
+   "Fitted short"
+  ],
+  "back": true,
+  "colours": [
+   "Maroon"
+  ],
+  "spec": [
+   "Custom made.",
+   "Different fabrics and color options are available.",
+   "Sizes available: Small, Medium, Large, XL, XXL, XXXL."
+  ],
+  "sized": true
+ },
+ {
+  "slug": "track-and-fieldtop-bottom-d",
+  "name": "Track and Field Top & Bottom-D",
+  "key": "track-d",
+  "cats": [
+   "playing-shirt-short"
+  ],
+  "type": "Top & bottom",
+  "views": [
+   "Front",
+   "Back",
+   "Short",
+   "Fitted short"
+  ],
+  "back": true,
+  "colours": [
+   "Navy Blue",
+   "Orange"
+  ],
+  "spec": [
+   "Custom made.",
+   "Different fabrics and color options are available.",
+   "Sizes available: Small, Medium, Large, XL, XXL, XXXL."
+  ],
+  "sized": true
+ },
+ {
+  "slug": "track-and-fieldtop-bottom-e",
+  "name": "Track and Field Top & Bottom-E",
+  "key": "track-e",
+  "cats": [
+   "playing-shirt-short"
+  ],
+  "type": "Top & bottom",
+  "views": [
+   "Front",
+   "Back",
+   "Short",
+   "Fitted short"
+  ],
+  "back": true,
+  "colours": [
+   "Navy Blue"
+  ],
+  "spec": [
+   "Custom made.",
+   "Different fabrics and color options are available.",
+   "Sizes available: Small, Medium, Large, XL, XXL, XXXL."
+  ],
+  "sized": true
+ },
+ {
+  "slug": "track-and-fieldtop-bottom-f",
+  "name": "Track and Field Top & Bottom-F",
+  "key": "track-f",
+  "cats": [
+   "playing-shirt-short"
+  ],
+  "type": "Top & bottom",
+  "views": [
+   "Front",
+   "Back",
+   "Short",
+   "Fitted short"
+  ],
+  "back": true,
+  "colours": [
+   "Light Blue",
+   "Black"
+  ],
+  "spec": [
+   "Custom made.",
+   "Different fabrics and color options are available.",
+   "Sizes available: Small, Medium, Large, XL, XXL, XXXL."
+  ],
+  "sized": true
+ },
+ {
+  "slug": "track-and-fieldtop-bottom-g",
+  "name": "Track and Field Top & Bottom-G",
+  "key": "track-g",
+  "cats": [
+   "playing-shirt-short"
+  ],
+  "type": "Top & bottom",
+  "views": [
+   "Front",
+   "Back",
+   "Short",
+   "Fitted short"
+  ],
+  "back": true,
+  "colours": [
+   "Yellow"
+  ],
+  "spec": [
+   "Custom made.",
+   "Different fabrics and color options are available.",
+   "Sizes available: Small, Medium, Large, XL, XXL, XXXL."
+  ],
+  "sized": true
+ },
+ {
+  "slug": "tss-a",
+  "name": "Training T-Shirt & Short-A",
+  "key": "training-a",
+  "cats": [
+   "training-shirt-pant-short",
+   "training-shirt-pant-short-basketball",
+   "training-shirt-pant-short-cricket",
+   "training-shirt-pant-short-field-hockey",
+   "training-shirt-pant-short-soccer",
+   "training-shirt-pant-short-track-field"
+  ],
+  "type": "T-shirt & short",
+  "views": [
+   "Front",
+   "Back",
+   "Short front",
+   "Short side",
+   "Short back"
+  ],
+  "back": true,
+  "colours": [
+   "Red",
+   "Black"
+  ],
+  "spec": [
+   "Custom made.",
+   "Different fabrics and color options are available.",
+   "Sizes available: Small, Medium, Large, XL, XXL, XXXL."
+  ],
+  "sized": true
+ },
+ {
+  "slug": "trainingt-shirt-short-b",
+  "name": "Training T-Shirt & Short-B",
+  "key": "training-b",
+  "cats": [
+   "training-shirt-pant-short",
+   "training-shirt-pant-short-basketball",
+   "training-shirt-pant-short-cricket",
+   "training-shirt-pant-short-field-hockey",
+   "training-shirt-pant-short-soccer",
+   "training-shirt-pant-short-track-field"
+  ],
+  "type": "T-shirt & short",
+  "views": [
+   "Front",
+   "Back",
+   "Short front",
+   "Short side",
+   "Short back"
+  ],
+  "back": true,
+  "colours": [
+   "Black",
+   "Royal Blue"
+  ],
+  "spec": [
+   "Custom made.",
+   "Different fabrics and color options are available.",
+   "Sizes available: Small, Medium, Large, XL, XXL, XXXL."
+  ],
+  "sized": true
+ },
+ {
+  "slug": "trainingt-shirt-short-c",
+  "name": "Training T-Shirt & Short-C",
+  "key": "training-c",
+  "cats": [
+   "training-shirt-pant-short",
+   "training-shirt-pant-short-basketball",
+   "training-shirt-pant-short-cricket",
+   "training-shirt-pant-short-field-hockey",
+   "training-shirt-pant-short-soccer",
+   "training-shirt-pant-short-track-field"
+  ],
+  "type": "T-shirt & short",
+  "views": [
+   "Front",
+   "Back",
+   "Short front",
+   "Short side",
+   "Short back"
+  ],
+  "back": true,
+  "colours": [
+   "Navy Blue",
+   "Light Blue",
+   "Yellow"
+  ],
+  "spec": [
+   "Custom made.",
+   "Different fabrics and color options are available.",
+   "Sizes available: Small, Medium, Large, XL, XXL, XXXL."
+  ],
+  "sized": true
+ },
+ {
+  "slug": "trainingt-shirt-short-d",
+  "name": "Training T-Shirt & Short-D",
+  "key": "training-d",
+  "cats": [
+   "training-shirt-pant-short",
+   "training-shirt-pant-short-basketball",
+   "training-shirt-pant-short-cricket",
+   "training-shirt-pant-short-field-hockey",
+   "training-shirt-pant-short-soccer",
+   "training-shirt-pant-short-track-field"
+  ],
+  "type": "T-shirt & short",
+  "views": [
+   "Front",
+   "Back",
+   "Short front",
+   "Short side",
+   "Short back"
+  ],
+  "back": true,
+  "colours": [
+   "Navy Blue",
+   "Light Blue",
+   "Yellow"
+  ],
+  "spec": [
+   "Custom made.",
+   "Different fabrics and color options are available.",
+   "Sizes available: Small, Medium, Large, XL, XXL, XXXL."
+  ],
+  "sized": true
+ },
+ {
+  "slug": "training-t-shirt-short-e",
+  "name": "Training T-Shirt & Short-E",
+  "key": "training-e",
+  "cats": [
+   "training-shirt-pant-short",
+   "training-shirt-pant-short-basketball",
+   "training-shirt-pant-short-cricket",
+   "training-shirt-pant-short-field-hockey",
+   "training-shirt-pant-short-soccer",
+   "training-shirt-pant-short-track-field"
+  ],
+  "type": "T-shirt & short",
+  "views": [
+   "Front",
+   "Back",
+   "Short front",
+   "Short side",
+   "Short back"
+  ],
+  "back": true,
+  "colours": [
+   "Black",
+   "Yellow"
+  ],
+  "spec": [
+   "Custom made.",
+   "Different fabrics and color options are available.",
+   "Sizes available: Small, Medium, Large, XL, XXL, XXXL."
+  ],
+  "sized": true
+ },
+ {
+  "slug": "trainingt-shirt-short-f",
+  "name": "Training T-Shirt & Short-F",
+  "key": "training-f",
+  "cats": [
+   "training-shirt-pant-short",
+   "training-shirt-pant-short-basketball",
+   "training-shirt-pant-short-cricket",
+   "training-shirt-pant-short-field-hockey",
+   "training-shirt-pant-short-soccer",
+   "training-shirt-pant-short-track-field"
+  ],
+  "type": "T-shirt & short",
+  "views": [
+   "Front",
+   "Back",
+   "Short front",
+   "Short side",
+   "Short back"
+  ],
+  "back": true,
+  "colours": [
+   "Navy Blue"
+  ],
+  "spec": [
+   "Custom made.",
+   "Different fabrics and color options are available.",
+   "Sizes available: Small, Medium, Large, XL, XXL, XXXL."
+  ],
+  "sized": true
+ },
+ {
+  "slug": "cap-a",
+  "name": "Cap-A",
+  "key": "cap-a",
+  "cats": [
+   "caps"
+  ],
+  "type": "Cap",
+  "views": [
+   "Left side",
+   "Right side",
+   "Back"
+  ],
+  "back": true,
+  "colours": [
+   "Navy Blue"
+  ],
+  "spec": [
+   "Different fabrics and color options are available."
+  ],
+  "sized": false
+ },
+ {
+  "slug": "cap-b",
+  "name": "Cap-B",
+  "key": "cap-b",
+  "cats": [
+   "caps"
+  ],
+  "type": "Cap",
+  "views": [
+   "Left side",
+   "Right side",
+   "Back"
+  ],
+  "back": true,
+  "colours": [
+   "Red"
+  ],
+  "spec": [
+   "Different fabrics and color options are available."
+  ],
+  "sized": false
+ },
+ {
+  "slug": "cap-c",
+  "name": "Cap-C",
+  "key": "cap-c",
+  "cats": [
+   "caps"
+  ],
+  "type": "Cap",
+  "views": [
+   "Left side",
+   "Right side",
+   "Back"
+  ],
+  "back": true,
+  "colours": [
+   "Royal Blue"
+  ],
+  "spec": [
+   "Different fabrics and color options are available."
+  ],
+  "sized": false
+ },
+ {
+  "slug": "cap-d",
+  "name": "Cap-D",
+  "key": "cap-d",
+  "cats": [
+   "caps"
+  ],
+  "type": "Cap",
+  "views": [
+   "Left side",
+   "Right side",
+   "Back"
+  ],
+  "back": true,
+  "colours": [
+   "Navy Blue",
+   "Red"
+  ],
+  "spec": [
+   "Different fabrics and color options are available."
+  ],
+  "sized": false
+ },
+ {
+  "slug": "cap-e",
+  "name": "Cap-E",
+  "key": "cap-e",
+  "cats": [
+   "caps"
+  ],
+  "type": "Cap",
+  "views": [
+   "Left side",
+   "Right side",
+   "Back"
+  ],
+  "back": true,
+  "colours": [
+   "Navy Blue",
+   "Light Green"
+  ],
+  "spec": [
+   "Different fabrics and color options are available."
+  ],
+  "sized": false
+ },
+ {
+  "slug": "cap-f",
+  "name": "Cap-F",
+  "key": "cap-f",
+  "cats": [
+   "caps"
+  ],
+  "type": "Cap",
+  "views": [
+   "Left side",
+   "Right side",
+   "Back"
+  ],
+  "back": true,
+  "colours": [
+   "Royal Blue",
+   "Navy Blue"
+  ],
+  "spec": [
+   "Different fabrics and color options are available."
+  ],
+  "sized": false
+ },
+ {
+  "slug": "fleece-jacketfull-sleeves-a",
+  "name": "Fleece Jacket Full Sleeves-A",
+  "key": "fleece-a",
+  "cats": [
+   "fleece-full-sleeves"
+  ],
+  "type": "Fleece jacket",
+  "views": [
+   "Front",
+   "Back"
+  ],
+  "back": true,
+  "colours": [
+   "Black"
+  ],
+  "spec": [
+   "Custom made.",
+   "Different fabrics and color options are available.",
+   "Sizes available: Small, Medium, Large, XL, XXL, XXXL."
+  ],
+  "sized": true
+ },
+ {
+  "slug": "fleece-jacketfull-sleeves-b",
+  "name": "Fleece Jacket Full Sleeves-B",
+  "key": "fleece-b",
+  "cats": [
+   "fleece-full-sleeves"
+  ],
+  "type": "Fleece jacket",
+  "views": [
+   "Front",
+   "Back"
+  ],
+  "back": true,
+  "colours": [
+   "Navy Blue"
+  ],
+  "spec": [
+   "Custom made.",
+   "Different fabrics and color options are available.",
+   "Sizes available: Small, Medium, Large, XL, XXL, XXXL."
+  ],
+  "sized": true
+ },
+ {
+  "slug": "fleece-jacketfull-sleeves-c",
+  "name": "Fleece Jacket Full Sleeves-C",
+  "key": "fleece-c",
+  "cats": [
+   "fleece-full-sleeves"
+  ],
+  "type": "Fleece jacket",
+  "views": [
+   "Front",
+   "Back"
+  ],
+  "back": true,
+  "colours": [
+   "Royal Blue"
+  ],
+  "spec": [
+   "Custom made.",
+   "Different fabrics and color options are available.",
+   "Sizes available: Small, Medium, Large, XL, XXL, XXXL."
+  ],
+  "sized": true
+ },
+ {
+  "slug": "fleece-jacketfull-sleeves-d",
+  "name": "Fleece Jacket Full Sleeves-D",
+  "key": "fleece-d",
+  "cats": [
+   "fleece-full-sleeves"
+  ],
+  "type": "Fleece jacket",
+  "views": [
+   "Front",
+   "Back"
+  ],
+  "back": true,
+  "colours": [
+   "Grey"
+  ],
+  "spec": [
+   "Custom made.",
+   "Different fabrics and color options are available.",
+   "Sizes available: Small, Medium, Large, XL, XXL, XXXL."
+  ],
+  "sized": true
+ },
+ {
+  "slug": "fleece-jacketfull-sleeves-e",
+  "name": "Fleece Jacket Full Sleeves-E",
+  "key": "fleece-e",
+  "cats": [
+   "fleece-full-sleeves"
+  ],
+  "type": "Fleece jacket",
+  "views": [
+   "Front",
+   "Back"
+  ],
+  "back": true,
+  "colours": [
+   "Navy Blue"
+  ],
+  "spec": [
+   "Custom made.",
+   "Different fabrics and color options are available.",
+   "Sizes available: Small, Medium, Large, XL, XXL, XXXL."
+  ],
+  "sized": true
+ },
+ {
+  "slug": "fleece-jacketfull-sleeves-f",
+  "name": "Fleece Jacket Full Sleeves-F",
+  "key": "fleece-f",
+  "cats": [
+   "fleece-full-sleeves"
+  ],
+  "type": "Fleece jacket",
+  "views": [
+   "Front",
+   "Back"
+  ],
+  "back": true,
+  "colours": [
+   "Red"
+  ],
+  "spec": [
+   "Custom made.",
+   "Different fabrics and color options are available.",
+   "Sizes available: Small, Medium, Large, XL, XXL, XXXL."
+  ],
+  "sized": true
+ },
+ {
+  "slug": "fleece-jacketfull-sleeves-g",
+  "name": "Fleece Jacket Full Sleeves-G",
+  "key": "fleece-g",
+  "cats": [
+   "fleece-full-sleeves"
+  ],
+  "type": "Fleece jacket",
+  "views": [
+   "Front",
+   "Back"
+  ],
+  "back": true,
+  "colours": [
+   "Grey"
+  ],
+  "spec": [
+   "Custom made.",
+   "Different fabrics and color options are available.",
+   "Sizes available: Small, Medium, Large, XL, XXL, XXXL."
+  ],
+  "sized": true
+ },
+ {
+  "slug": "fleece-jacketfull-sleeves-h",
+  "name": "Fleece Jacket Full Sleeves-H",
+  "key": "fleece-h",
+  "cats": [
+   "fleece-full-sleeves"
+  ],
+  "type": "Fleece jacket",
+  "views": [
+   "Front",
+   "Back"
+  ],
+  "back": true,
+  "colours": [
+   "Black"
+  ],
+  "spec": [
+   "Custom made.",
+   "Different fabrics and color options are available.",
+   "Sizes available: Small, Medium, Large, XL, XXL, XXXL."
+  ],
+  "sized": true
+ },
+ {
+  "slug": "fleece-jacketfull-sleeves-i",
+  "name": "Fleece Jacket Full Sleeves-I",
+  "key": "fleece-i",
+  "cats": [
+   "fleece-full-sleeves"
+  ],
+  "type": "Fleece jacket",
+  "views": [
+   "Front",
+   "Back"
+  ],
+  "back": true,
+  "colours": [
+   "Royal Blue"
+  ],
+  "spec": [
+   "Custom made.",
+   "Different fabrics and color options are available.",
+   "Sizes available: Small, Medium, Large, XL, XXL, XXXL."
+  ],
+  "sized": true
+ },
+ {
+  "slug": "fleece-hoodyfull-sleeves-a",
+  "name": "Fleece Hoody Full Sleeves-A",
+  "key": "hoody-a",
+  "cats": [
+   "hoodies-full-sleeves"
+  ],
+  "type": "Hoody",
+  "views": [
+   "Front",
+   "Back"
+  ],
+  "back": true,
+  "colours": [
+   "Royal Blue"
+  ],
+  "spec": [
+   "Custom made.",
+   "Different fabrics and color options are available.",
+   "Sizes available: Small, Medium, Large, XL, XXL, XXXL."
+  ],
+  "sized": true
+ },
+ {
+  "slug": "fleece-hoodyfull-sleeves-b",
+  "name": "Fleece Hoody Full Sleeves-B",
+  "key": "hoody-b",
+  "cats": [
+   "hoodies-full-sleeves"
+  ],
+  "type": "Hoody",
+  "views": [
+   "Front",
+   "Back"
+  ],
+  "back": true,
+  "colours": [
+   "Navy Blue"
+  ],
+  "spec": [
+   "Custom made.",
+   "Different fabrics and color options are available.",
+   "Sizes available: Small, Medium, Large, XL, XXL, XXXL."
+  ],
+  "sized": true
+ },
+ {
+  "slug": "fleece-hoodyfull-sleeves-c",
+  "name": "Fleece Hoody Full Sleeves-C",
+  "key": "hoody-c",
+  "cats": [
+   "hoodies-full-sleeves"
+  ],
+  "type": "Hoody",
+  "views": [
+   "Front",
+   "Back"
+  ],
+  "back": true,
+  "colours": [
+   "Black"
+  ],
+  "spec": [
+   "Custom made.",
+   "Different fabrics and color options are available.",
+   "Sizes available: Small, Medium, Large, XL, XXL, XXXL."
+  ],
+  "sized": true
+ },
+ {
+  "slug": "fleece-hoodyfull-sleeves-d",
+  "name": "Fleece Hoody Full Sleeves-D",
+  "key": "hoody-d",
+  "cats": [
+   "hoodies-full-sleeves"
+  ],
+  "type": "Hoody",
+  "views": [
+   "Front",
+   "Back",
+   "Pant front",
+   "Pant side",
+   "Pant back"
+  ],
+  "back": true,
+  "colours": [
+   "Black"
+  ],
+  "spec": [
+   "Custom made.",
+   "Different fabrics and color options are available.",
+   "Sizes available: Small, Medium, Large, XL, XXL, XXXL."
+  ],
+  "sized": true
+ },
+ {
+  "slug": "polo-a",
+  "name": "Polo-A",
+  "key": "polo-a",
+  "cats": [
+   "polo"
+  ],
+  "type": "Polo",
+  "views": [
+   "Front",
+   "Back"
+  ],
+  "back": true,
+  "colours": [
+   "Navy Blue"
+  ],
+  "spec": [
+   "Custom made.",
+   "Different fabrics and color options are available.",
+   "Sizes available: Small, Medium, Large, XL, XXL, XXXL."
+  ],
+  "sized": true
+ },
+ {
+  "slug": "polo-b",
+  "name": "Polo-B",
+  "key": "polo-b",
+  "cats": [
+   "polo"
+  ],
+  "type": "Polo",
+  "views": [
+   "Front",
+   "Back"
+  ],
+  "back": true,
+  "colours": [
+   "Black",
+   "Maroon"
+  ],
+  "spec": [
+   "Custom made.",
+   "Different fabrics and color options are available.",
+   "Sizes available: Small, Medium, Large, XL, XXL, XXXL."
+  ],
+  "sized": true
+ },
+ {
+  "slug": "polo-c",
+  "name": "Polo-C",
+  "key": "polo-c",
+  "cats": [
+   "polo"
+  ],
+  "type": "Polo",
+  "views": [
+   "Front",
+   "Back"
+  ],
+  "back": true,
+  "colours": [
+   "Black"
+  ],
+  "spec": [
+   "Custom made.",
+   "Different fabrics and color options are available.",
+   "Sizes available: Small, Medium, Large, XL, XXL, XXXL."
+  ],
+  "sized": true
+ },
+ {
+  "slug": "polo-d",
+  "name": "Polo-D",
+  "key": "polo-d",
+  "cats": [
+   "polo"
+  ],
+  "type": "Polo",
+  "views": [
+   "Front",
+   "Back"
+  ],
+  "back": true,
+  "colours": [
+   "Royal Blue"
+  ],
+  "spec": [
+   "Custom made.",
+   "Different fabrics and color options are available.",
+   "Sizes available: Small, Medium, Large, XL, XXL, XXXL."
+  ],
+  "sized": true
+ },
+ {
+  "slug": "polo-e",
+  "name": "Polo-E",
+  "key": "polo-e",
+  "cats": [
+   "polo"
+  ],
+  "type": "Polo",
+  "views": [
+   "Front",
+   "Back"
+  ],
+  "back": true,
+  "colours": [
+   "Pure White"
+  ],
+  "spec": [
+   "Custom made.",
+   "Different fabrics and color options are available.",
+   "Sizes available: Small, Medium, Large, XL, XXL, XXXL."
+  ],
+  "sized": true
+ },
+ {
+  "slug": "polo-f",
+  "name": "Polo-F",
+  "key": "polo-f",
+  "cats": [
+   "polo"
+  ],
+  "type": "Polo",
+  "views": [
+   "Front",
+   "Back"
+  ],
+  "back": true,
+  "colours": [
+   "Black"
+  ],
+  "spec": [
+   "Custom made.",
+   "Different fabrics and color options are available.",
+   "Sizes available: Small, Medium, Large, XL, XXL, XXXL."
+  ],
+  "sized": true
+ },
+ {
+  "slug": "socks",
+  "name": "Socks",
+  "key": "socks-a",
+  "cats": [
+   "socks"
+  ],
+  "type": "Socks",
+  "views": [
+   "Red",
+   "Grey",
+   "Black",
+   "Navy"
+  ],
+  "back": false,
+  "colours": [
+   "Black",
+   "Navy Blue",
+   "Red"
+  ],
+  "spec": [
+   "Available in different colors."
+  ],
+  "sized": false
+ },
+ {
+  "slug": "track-suit-a",
+  "name": "Track Suit-A",
+  "key": "tracksuit-a",
+  "cats": [
+   "track-suit"
+  ],
+  "type": "Track suit",
+  "views": [
+   "Front",
+   "Back",
+   "Pant front",
+   "Pant side",
+   "Pant back"
+  ],
+  "back": true,
+  "colours": [
+   "Black"
+  ],
+  "spec": [
+   "Custom made.",
+   "Different fabrics and color options are available.",
+   "Sizes available: Small, Medium, Large, XL, XXL, XXXL."
+  ],
+  "sized": true
+ },
+ {
+  "slug": "track-suit-b",
+  "name": "Track Suit-B",
+  "key": "tracksuit-b",
+  "cats": [
+   "track-suit"
+  ],
+  "type": "Track suit",
+  "views": [
+   "Front",
+   "Back",
+   "Pant front",
+   "Pant side",
+   "Pant back"
+  ],
+  "back": true,
+  "colours": [
+   "Black",
+   "Light Blue"
+  ],
+  "spec": [
+   "Custom made.",
+   "Different fabrics and color options are available.",
+   "Sizes available: Small, Medium, Large, XL, XXL, XXXL."
+  ],
+  "sized": true
+ },
+ {
+  "slug": "track-suit-c",
+  "name": "Track Suit-C",
+  "key": "tracksuit-c",
+  "cats": [
+   "track-suit"
+  ],
+  "type": "Track suit",
+  "views": [
+   "Front",
+   "Back",
+   "Pant front",
+   "Pant side",
+   "Pant back"
+  ],
+  "back": true,
+  "colours": [
+   "Navy Blue"
+  ],
+  "spec": [
+   "Custom made.",
+   "Different fabrics and color options are available.",
+   "Sizes available: Small, Medium, Large, XL, XXL, XXXL."
+  ],
+  "sized": true
+ },
+ {
+  "slug": "track-suit-d",
+  "name": "Track Suit-D",
+  "key": "tracksuit-d",
+  "cats": [
+   "track-suit"
+  ],
+  "type": "Track suit",
+  "views": [
+   "Front",
+   "Back",
+   "Pant front",
+   "Pant side",
+   "Pant back"
+  ],
+  "back": true,
+  "colours": [
+   "Black"
+  ],
+  "spec": [
+   "Custom made.",
+   "Different fabrics and color options are available.",
+   "Sizes available: Small, Medium, Large, XL, XXL, XXXL."
+  ],
+  "sized": true
+ },
+ {
+  "slug": "track-suit-e",
+  "name": "Track Suit-E",
+  "key": "tracksuit-e",
+  "cats": [
+   "track-suit"
+  ],
+  "type": "Track suit",
+  "views": [
+   "Front",
+   "Back",
+   "Pant front",
+   "Pant side",
+   "Pant back"
+  ],
+  "back": true,
+  "colours": [
+   "Navy Blue"
+  ],
+  "spec": [
+   "Custom made.",
+   "Different fabrics and color options are available.",
+   "Sizes available: Small, Medium, Large, XL, XXL, XXXL."
+  ],
+  "sized": true
+ },
+ {
+  "slug": "track-suit-f",
+  "name": "Track Suit-F",
+  "key": "tracksuit-f",
+  "cats": [
+   "track-suit"
+  ],
+  "type": "Track suit",
+  "views": [
+   "Front",
+   "Back",
+   "Pant front",
+   "Pant side",
+   "Pant back"
+  ],
+  "back": true,
+  "colours": [
+   "Royal Blue"
+  ],
+  "spec": [
+   "Custom made.",
+   "Different fabrics and color options are available.",
+   "Sizes available: Small, Medium, Large, XL, XXL, XXXL."
+  ],
+  "sized": true
+ },
+ {
+  "slug": "win-jacketfull-sleeves-a",
+  "name": "Wind Jacket Full Sleeves-A",
+  "key": "wind-full-a",
+  "cats": [
+   "wind-jacket-full-sleeves"
+  ],
+  "type": "Wind jacket",
+  "views": [
+   "Front",
+   "Back"
+  ],
+  "back": true,
+  "colours": [
+   "Black",
+   "Red"
+  ],
+  "spec": [
+   "Custom made.",
+   "Different fabrics and color options are available.",
+   "Sizes available: Small, Medium, Large, XL, XXL, XXXL."
+  ],
+  "sized": true
+ },
+ {
+  "slug": "win-jacketfull-sleeves-b",
+  "name": "Wind Jacket Full Sleeves-B",
+  "key": "wind-full-b",
+  "cats": [
+   "wind-jacket-full-sleeves"
+  ],
+  "type": "Wind jacket",
+  "views": [
+   "Front",
+   "Back"
+  ],
+  "back": true,
+  "colours": [
+   "Red",
+   "Black"
+  ],
+  "spec": [
+   "Custom made.",
+   "Different fabrics and color options are available.",
+   "Sizes available: Small, Medium, Large, XL, XXL, XXXL."
+  ],
+  "sized": true
+ },
+ {
+  "slug": "win-jacketfull-sleeves-c",
+  "name": "Wind Jacket Full Sleeves-C",
+  "key": "wind-full-c",
+  "cats": [
+   "wind-jacket-full-sleeves"
+  ],
+  "type": "Wind jacket",
+  "views": [
+   "Front",
+   "Back"
+  ],
+  "back": true,
+  "colours": [
+   "Royal Blue",
+   "Black"
+  ],
+  "spec": [
+   "Custom made.",
+   "Different fabrics and color options are available.",
+   "Sizes available: Small, Medium, Large, XL, XXL, XXXL."
+  ],
+  "sized": true
+ },
+ {
+  "slug": "win-jacketfull-sleeves-d",
+  "name": "Wind Jacket Full Sleeves-D",
+  "key": "wind-full-d",
+  "cats": [
+   "wind-jacket-full-sleeves"
+  ],
+  "type": "Wind jacket",
+  "views": [
+   "Front",
+   "Back"
+  ],
+  "back": true,
+  "colours": [
+   "Navy Blue",
+   "Red"
+  ],
+  "spec": [
+   "Custom made.",
+   "Different fabrics and color options are available.",
+   "Sizes available: Small, Medium, Large, XL, XXL, XXXL."
+  ],
+  "sized": true
+ },
+ {
+  "slug": "win-jackethalf-sleeves-a",
+  "name": "Wind Jacket Half Sleeves-A",
+  "key": "wind-half-a",
+  "cats": [
+   "wind-jacket-half-sleeves"
+  ],
+  "type": "Wind jacket",
+  "views": [
+   "Front",
+   "Back"
+  ],
+  "back": true,
+  "colours": [
+   "Black",
+   "Red"
+  ],
+  "spec": [
+   "Custom made.",
+   "Different fabrics and color options are available.",
+   "Sizes available: Small, Medium, Large, XL, XXL, XXXL."
+  ],
+  "sized": true
+ },
+ {
+  "slug": "win-jackethalf-sleeves-b",
+  "name": "Wind Jacket Half Sleeves-B",
+  "key": "wind-half-b",
+  "cats": [
+   "wind-jacket-half-sleeves"
+  ],
+  "type": "Wind jacket",
+  "views": [
+   "Front",
+   "Back"
+  ],
+  "back": true,
+  "colours": [
+   "Royal Blue",
+   "Black"
+  ],
+  "spec": [
+   "Custom made.",
+   "Different fabrics and color options are available.",
+   "Sizes available: Small, Medium, Large, XL, XXL, XXXL."
+  ],
+  "sized": true
+ },
+ {
+  "slug": "win-jackethalf-sleeves-c",
+  "name": "Wind Jacket Half Sleeves-C",
+  "key": "wind-half-c",
+  "cats": [
+   "wind-jacket-half-sleeves"
+  ],
+  "type": "Wind jacket",
+  "views": [
+   "Front",
+   "Back"
+  ],
+  "back": true,
+  "colours": [
+   "Red",
+   "Black"
+  ],
+  "spec": [
+   "Custom made.",
+   "Different fabrics and color options are available.",
+   "Sizes available: Small, Medium, Large, XL, XXL, XXXL."
+  ],
+  "sized": true
+ },
+ {
+  "slug": "win-jackethalf-sleeves-d",
+  "name": "Wind Jacket Half Sleeves-D",
+  "key": "wind-half-d",
+  "cats": [
+   "wind-jacket-half-sleeves"
+  ],
+  "type": "Wind jacket",
+  "views": [
+   "Front",
+   "Back"
+  ],
+  "back": true,
+  "colours": [
+   "Navy Blue",
+   "Red"
+  ],
+  "spec": [
+   "Custom made.",
+   "Different fabrics and color options are available.",
+   "Sizes available: Small, Medium, Large, XL, XXL, XXXL."
+  ],
+  "sized": true
+ }
+]

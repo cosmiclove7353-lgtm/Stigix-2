@@ -1,0 +1,6 @@
+{
+  "eslint.workingDirectories": ["web"],
+  "typescript.tsdk": "web/node_modules/typescript/lib",
+  "python.defaultInterpreterPath": "${workspaceFolder}/api/.venv/bin/python",
+  "files.exclude": { "**/.next": true, "**/__pycache__": true }
+}
