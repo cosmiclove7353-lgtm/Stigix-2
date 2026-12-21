@@ -10,5 +10,5 @@
     "start": "node scripts/development/run.mjs start",
     "check": "node scripts/development/check.mjs"
   },
-  "engines": { "node": ">=22" }
+  "engines": { "node": "22.x" }
 }

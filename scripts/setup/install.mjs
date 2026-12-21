@@ -3,6 +3,11 @@ import { copyFileSync, existsSync } from "node:fs";
 import { join } from "node:path";
 import { api, findPython, hasApi, run, venv, web } from "../shared.mjs";
 
+if (process.env.VERCEL === "1") {
+  console.log("Skipping local API setup during Vercel install.");
+  process.exit(0);
+}
+
 const need = (ok, what) => { if (!ok) { console.error(`\nSetup stopped: ${what}`); process.exit(1); } };
 need(run("npm", ["ci", "--no-audit", "--no-fund"], web), "the site packages did not install.");
 if (!existsSync(join(web, ".env.local"))) copyFileSync(join(web, ".env.example"), join(web, ".env.local"));

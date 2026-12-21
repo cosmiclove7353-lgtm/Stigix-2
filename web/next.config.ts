@@ -11,7 +11,10 @@ const nextConfig: NextConfig = {
   pageExtensions: ["tsx"],
   env: { NEXT_PUBLIC_STATIC_PREVIEW: preview ? "1" : "" },
   images: preview ? { unoptimized: true } : { formats: ["image/avif", "image/webp"], qualities: [75, 85] },
-  turbopack: { rules: { "*.css": { loaders: ["@tailwindcss/turbopack"], as: "*.css" } } },
+  turbopack: {
+    root: process.cwd(),
+    rules: { "*.css": { loaders: ["@tailwindcss/turbopack"], as: "*.css" } },
+  },
   ...(preview
     ? { output: "export" as const }
     : {
