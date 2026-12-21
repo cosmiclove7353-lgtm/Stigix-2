@@ -26,6 +26,12 @@ npm --prefix web start
 ```
 Both values are fixed at build time. Any Node 22 host works. Put HTTPS and compression in front, and open each page type once after release so images are prepared.
 
+### Vercel
+
+Set the Vercel project's **Root Directory** to `web` and leave **Output Directory** unset.
+The Next.js output is managed by Vercel automatically; do not set it to `public`, `out`, or
+another custom directory for this deployment.
+
 ## Going live
 1. Release on a staging address. Run the browser tests with `STIGIX_URL` set to it.
 2. Lower the DNS lifetime a day ahead, then switch.
