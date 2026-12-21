@@ -25,17 +25,17 @@ export function Header() {
 
   useEffect(() => {
     const el = root.current!;
-    let last = scrollY, queued = false;
+    let last = scrollY, frame = 0;
     const run = () => {
-      queued = false;
+      frame = 0;
       const y = scrollY;
       el.classList.toggle("scrolled", y > 24);
       if (Math.abs(y - last) > 6) { el.classList.toggle("tucked", y > last && y > innerHeight * 0.9 && !el.contains(document.activeElement)); last = y; }
     };
-    const on = () => { if (!queued) { queued = true; requestAnimationFrame(run); } };
+    const on = () => { frame ||= requestAnimationFrame(run); };
     run();
     addEventListener("scroll", on, { passive: true });
-    return () => removeEventListener("scroll", on);
+    return () => { cancelAnimationFrame(frame); removeEventListener("scroll", on); };
   }, []);
   useEffect(() => {
     if (!open) return;

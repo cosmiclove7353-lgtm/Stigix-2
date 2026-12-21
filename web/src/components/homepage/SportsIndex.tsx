@@ -16,10 +16,11 @@ export function SportsIndex() {
   const root = useRef<HTMLElement>(null);
   const [s, setS] = useState({ at: 0, was: 0 });
   const go = (i: number) => setS((o) => (o.at === i ? o : { at: i, was: o.at }));
-  useGSAP((_, safe) => {
-    const set = safe!((i: number) => go(i));
+  useGSAP(() => {
+    // These callbacks only update React. Re-entering the parent GSAP context from
+    // its media context would make each context own the other during teardown.
     gsap.matchMedia().add(MQ.wide, () => {
-      ScrollTrigger.create({ trigger: root.current, start: "top top", end: "bottom bottom", onUpdate: (t) => set(Math.min(categories.length - 1, Math.floor(t.progress * categories.length * 0.999))) });
+      ScrollTrigger.create({ trigger: root.current, start: "top top", end: "bottom bottom", onUpdate: (t) => go(Math.min(categories.length - 1, Math.floor(t.progress * categories.length * 0.999))) });
     });
   }, { scope: root });
   const c = categories[s.at], kit = getProduct(KIT[c.slug])!;

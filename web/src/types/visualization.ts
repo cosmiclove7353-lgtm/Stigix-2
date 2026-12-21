@@ -1,5 +1,5 @@
 export type ViewName = "threeQuarter" | "front" | "back" | "left" | "right" | "top" | "underside";
-export type GarmentPart = { role: "top" | "bottom"; modelPath: string; texture: string; size: [number, number, number]; hasBackArtwork: boolean; orientation: [number, number, number]; scale: number; worn?: { tuck: number; squeeze: [number, number] } };
+export type GarmentPart = { role: "top" | "bottom"; modelPath: string; texture: string; size: [number, number, number]; hasBackArtwork: boolean; orientation: [number, number, number]; worn?: { tuck: number } };
 export type Detail = { id: string; label: string; note: string; x: number; y: number; azimuth: number; polar: number; distance: number; /** aim at the cloth under the point instead of the centre plane */ touch?: boolean; spot?: [number, number] };
 export type GarmentVisualization = {
   productId: string; slug: string; preview: string; fabric: string; parts: GarmentPart[];

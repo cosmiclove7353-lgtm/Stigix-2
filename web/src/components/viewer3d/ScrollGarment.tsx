@@ -1,7 +1,8 @@
 "use client";
 import { ContactShadows, Environment, Lightformer } from "@react-three/drei";
 import { Canvas, useFrame, useThree } from "@react-three/fiber";
-import { Suspense, useEffect } from "react";
+import { GarmentAssets } from "./GarmentAssets";
+import { Suspense, useEffect, useMemo } from "react";
 import { MathUtils, NeutralToneMapping, Vector3 } from "three";
 import { GarmentModel } from "@/components/viewer3d/GarmentModel";
 import { visualizationFor } from "@/config/visualization";
@@ -24,22 +25,24 @@ function Rig({ progress }: { progress: React.RefObject<number> }) {
 }
 /** The complete outfit, moved only by scrolling. It draws when the page moves and rests otherwise. */
 export default function ScrollGarment({ p, progress, onReady, onFail }: { p: Product; progress: React.RefObject<number>; onReady: () => void; onFail: () => void }) {
-  const model = visualizationFor(p)!, [top, low] = model.parts, h = top.size[1] + low.size[1] - (low.worn?.tuck ?? 0);
+  const model = useMemo(() => visualizationFor(p)!, [p]), [top, low] = model.parts, h = top.size[1] + low.size[1] - (low.worn?.tuck ?? 0);
   return (
-    <Canvas frameloop="demand" dpr={[1, 1.75]} camera={{ fov: 28, near: 0.02, far: 12, position: [-1.5, 0.2, 3] }} gl={{ antialias: true, alpha: true, toneMapping: NeutralToneMapping, toneMappingExposure: 1.06 }} onCreated={({ gl }) => gl.domElement.addEventListener("webglcontextlost", onFail, { once: true })}>
-      <Suspense fallback={null}>
-        <GarmentModel part={top} fabric={model.fabric} y={(h - top.size[1]) / 2} />
-        <GarmentModel part={low} fabric={model.fabric} y={-(h - low.size[1]) / 2} worn />
-        <Environment resolution={128} frames={1} environmentIntensity={0.8}>
-          <color attach="background" args={["#8d8d8c"]} />
-          <Lightformer intensity={3.4} position={[-3, 2.4, 3]} scale={[2.4, 4, 1]} target={[0, 0, 0]} />
-          <Lightformer intensity={2.6} position={[4, 1, -2]} scale={[1.6, 5, 1]} target={[0, 0, 0]} />
-          <Lightformer intensity={1.2} position={[0, 5, 0]} scale={[6, 6, 1]} target={[0, 0, 0]} />
-        </Environment>
-        <directionalLight position={[-2.2, 2.6, 3]} intensity={1.3} /><directionalLight position={[2.8, 1.2, -2.6]} intensity={1.6} />
-        <ContactShadows frames={1} position={[0, -h / 2 - 0.02, 0]} scale={2} far={0.5} blur={2.6} opacity={0.6} resolution={256} />
-        <Rig progress={progress} /><Ready on={onReady} />
-      </Suspense>
+    <Canvas frameloop="demand" dpr={[1, 1.75]} camera={{ fov: 28, near: 0.02, far: 12, position: [-1.5, 0.2, 3] }} gl={{ antialias: true, alpha: true, toneMapping: NeutralToneMapping, toneMappingExposure: 1.06 }}>
+      <GarmentAssets model={model} onFail={onFail}>
+        <Suspense fallback={null}>
+          <GarmentModel part={top} fabric={model.fabric} y={(h - top.size[1]) / 2} />
+          <GarmentModel part={low} fabric={model.fabric} y={-(h - low.size[1]) / 2} />
+          <Environment resolution={128} frames={1} environmentIntensity={0.8}>
+            <color attach="background" args={["#8d8d8c"]} />
+            <Lightformer intensity={3.4} position={[-3, 2.4, 3]} scale={[2.4, 4, 1]} target={[0, 0, 0]} />
+            <Lightformer intensity={2.6} position={[4, 1, -2]} scale={[1.6, 5, 1]} target={[0, 0, 0]} />
+            <Lightformer intensity={1.2} position={[0, 5, 0]} scale={[6, 6, 1]} target={[0, 0, 0]} />
+          </Environment>
+          <directionalLight position={[-2.2, 2.6, 3]} intensity={1.3} /><directionalLight position={[2.8, 1.2, -2.6]} intensity={1.6} />
+          <ContactShadows frames={1} position={[0, -h / 2 - 0.02, 0]} scale={2} far={0.5} blur={2.6} opacity={0.6} resolution={256} />
+          <Rig progress={progress} /><Ready on={onReady} />
+        </Suspense>
+      </GarmentAssets>
     </Canvas>
   );
 }

@@ -24,11 +24,10 @@ export function GarmentStage() {
   const [near, setNear] = useState(false);
   const [ready, setReady] = useState(false);
   const ok = useCallback(() => setReady(true), []), bad = useCallback(() => { setNear(false); setReady(false); }, []);
-  useGSAP((_, safe) => {
-    const step = safe!((i: number) => setN(i)), load = safe!(() => { if (hasWebGL()) setNear(true); });
+  useGSAP(() => {
     gsap.matchMedia().add(MQ.any, () => {
-      ScrollTrigger.create({ trigger: root.current, start: "top 160%", once: true, onEnter: load });
-      ScrollTrigger.create({ trigger: root.current, start: "top top", end: "bottom bottom", onUpdate: (t) => { progress.current = t.progress; step(Math.min(steps.length - 1, Math.round(t.progress * (steps.length - 1)))); } });
+      ScrollTrigger.create({ trigger: root.current, start: "top 160%", once: true, onEnter: () => { if (hasWebGL()) setNear(true); } });
+      ScrollTrigger.create({ trigger: root.current, start: "top top", end: "bottom bottom", onUpdate: (t) => { progress.current = t.progress; setN(Math.min(steps.length - 1, Math.round(t.progress * (steps.length - 1)))); } });
       gsap.fromTo(".gs-light", { "--p": 0 }, { "--p": 1, ease: "none", scrollTrigger: { trigger: root.current, start: "top 80%", end: "top top", scrub: true } });
     });
   }, { scope: root });

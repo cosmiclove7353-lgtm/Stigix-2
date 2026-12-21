@@ -41,7 +41,12 @@ export function Listing({ items, showSport }: { items: Product[]; showSport?: bo
   useLayoutEffect(() => {
     const s = before.current;
     before.current = null;
-    if (s && grid.current) Flip.from(s, { targets: grid.current.querySelectorAll(".card"), duration: 0.5, ease: "power2.inOut", absolute: false, onEnter: (e) => gsap.fromTo(e, { opacity: 0 }, { opacity: 1, duration: 0.35, clearProps: "opacity" }) });
+    if (!s || !grid.current) return;
+    const cards = grid.current.querySelectorAll(".card");
+    const ctx = gsap.context(() => {
+      Flip.from(s, { targets: cards, duration: 0.5, ease: "power2.inOut", absolute: false, onEnter: (e) => gsap.fromTo(e, { opacity: 0 }, { opacity: 1, duration: 0.35, clearProps: "opacity" }) });
+    }, grid);
+    return () => ctx.revert();
   }, [list]);
   const set = (k: keyof typeof f, v: string) => change(() => { setF({ ...f, [k]: toggle(f[k], v) }); setN(PAGE); });
   const clear = () => change(() => { setF({ sport: [], type: [], colour: [] }); setN(PAGE); });

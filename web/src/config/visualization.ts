@@ -40,12 +40,10 @@ export const FABRICS: Record<string, { label: string; normal: string; repeat: nu
   woven: { label: "Light woven", normal: "/textures/fabrics/woven-normal.webp", repeat: 150, strength: 0.5, roughness: 0.6, sheen: 0.1 },
 };
 export const LINING = { normal: "/textures/fabrics/lining-normal.webp", repeat: 170, colour: "#d6d7d8" };
-/** Shorts and skirts are drawn smaller than the tops they belong to; this brings them back to size on the body. */
-const ON_BODY: Record<string, number> = { short: 1.2, "training-short": 1.16, "basketball-short": 1.12, skirt: 1.16 };
-const SOCK_COLOURS = [["Red", "red"], ["Grey", "grey"], ["Black", "black"], ["Navy", "navy"]];
+const SOCK_COLOURS = [["Red", "red"], ["Grey", "grey"], ["Black", "black"], ["Navy Blue", "navy"]];
 export const VIEWER = { fov: 28, gap: 0.035, minDistance: 0.34, minDetailDistance: 0.11, maxFit: 1.5, autoRotate: true, autoRotateSpeed: 0.42, defaultView: "threeQuarter" as ViewName };
 
-type Entry = { fabric: string; parts: { role: string; shape: string; back: boolean; size: number[]; worn?: { tuck: number; squeeze: number[] } }[] };
+type Entry = { fabric: string; parts: { role: string; shape: string; back: boolean; size: number[]; worn?: { tuck: number } }[] };
 const entries = models as Record<string, Entry>;
 
 /** Everything the viewer needs for one product, or null when it has no model yet. Swap `modelPath` and `texture` here for production scans. */
@@ -55,7 +53,7 @@ export function visualizationFor(p: Product): GarmentVisualization | null {
   const shape = m.parts[0].shape, sock = shape === "sock";
   return {
     productId: p.key, slug: p.slug, preview: `/images/products/${p.key}-front.webp`, fabric: m.fabric,
-    parts: m.parts.map((q) => ({ role: q.role as "top" | "bottom", modelPath: `/models/garments/${q.shape}.glb`, texture: sock ? `/textures/garments/${p.key}-red.webp` : `/textures/garments/${p.key}-${q.role}.webp`, size: q.size.map((v) => v * (ON_BODY[q.shape] ?? 1)) as [number, number, number], hasBackArtwork: q.back, orientation: [0, 0, 0], scale: ON_BODY[q.shape] ?? 1, worn: q.worn && { tuck: q.worn.tuck * (ON_BODY[q.shape] ?? 1), squeeze: q.worn.squeeze.map((v) => v / (ON_BODY[q.shape] ?? 1)) as [number, number] } })),
+    parts: m.parts.map((q) => ({ role: q.role as "top" | "bottom", modelPath: `/models/garments/${q.shape}.glb`, texture: sock ? `/textures/garments/${p.key}-red.webp` : `/textures/garments/${p.key}-${q.role}.webp`, size: q.size as [number, number, number], hasBackArtwork: q.back, orientation: [0, 0, 0], worn: q.worn && { tuck: q.worn.tuck } })),
     colourVariants: sock ? SOCK_COLOURS.map(([name, f]) => ({ name, texture: `/textures/garments/${p.key}-${f}.webp` })) : [],
     details: shape === "cap" ? CAP : sock ? SOCK : m.parts[0].role === "top" ? GARMENT : GARMENT.filter((d) => d.id !== "collar"), defaultView: VIEWER.defaultView, zoom: { min: VIEWER.minDistance, maxFit: VIEWER.maxFit }, autoRotate: VIEWER.autoRotate, placeholder: true, fallback: "images",
   };

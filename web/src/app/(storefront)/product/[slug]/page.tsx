@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ProductMedia } from "@/components/galleries/ProductMedia";
-import { BuyBox } from "@/components/products/BuyBox";
+import { BuyBox, ProductSelection } from "@/components/products/BuyBox";
 import { ProductCard } from "@/components/products/ProductCard";
 import { Recent } from "@/components/products/RecentlyViewed";
 import { Crumbs } from "@/components/ui/Breadcrumbs";
@@ -31,7 +31,7 @@ export default async function Page({ params }: Props) {
   const crumbs = places.length > 1 ? [{ name: "Shop", href: "/shop/" }, { name: p.name, href: productHref(p) }] : [{ name: cat.name, href: catHref(cat.slug) }, { name: sub.name, href: catHref(cat.slug, sub.slug) }, { name: p.name, href: productHref(p) }];
   return (
     <>
-      <div className="pd">
+      <ProductSelection key={p.key}><div className="pd">
         <div className="pd-m"><ProductMedia p={p} /></div>
         <div className="pd-i"><div className="pd-s">
           <Crumbs items={crumbs} />
@@ -44,7 +44,7 @@ export default async function Page({ params }: Props) {
           <Acc h="Care"><p>Care depends on the fabric chosen for your order. Ask for care instructions with your quote.</p></Acc>
           {places.length > 1 && <Acc h="Made for"><ul className="dots">{places.map((x) => <li key={x.sub.slug}><Link href={catHref(x.cat.slug, x.sub.slug)}>{x.cat.name}</Link></li>)}</ul></Acc>}
         </div></div>
-      </div>
+      </div></ProductSelection>
       <section className="pd-x" aria-label="Collection"><Pic id={cat.image} sizes="100vw" alt="" /><Link href={places.length > 1 ? "/shop/" : catHref(cat.slug)} className="wrap"><span className="dsp">{places.length > 1 ? "Training" : cat.name}</span><b>See the whole collection<Icon n="arrow" /></b></Link></section>
       <section className="wrap rel" aria-labelledby="rl-h"><h2 id="rl-h">More like this</h2><div className="grid g4">{related(p).map((q) => <ProductCard key={q.slug} p={q} morph />)}</div></section>
       <Recent slug={p.slug} />

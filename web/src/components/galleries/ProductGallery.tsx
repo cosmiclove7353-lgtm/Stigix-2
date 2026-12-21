@@ -6,7 +6,7 @@ import { Sheet } from "@/components/ui/Sheet";
 import { img } from "@/lib/catalog";
 import type { Product } from "@/types/catalog";
 
-export function Gallery({ p }: { p: Product }) {
+export function Gallery({ p, quick }: { p: Product; quick?: boolean }) {
   const look = p.views.length > 2 && !["Cap", "Pant"].includes(p.type) ? ["Full kit"] : [];
   const shots = [...look.map((l) => ({ l, src: img.front(p) })), ...p.views.map((l, i) => ({ l, src: img.view(p, i) }))];
   if (p.type === "Socks") shots.length = 1;
@@ -19,7 +19,7 @@ export function Gallery({ p }: { p: Product }) {
   return (
     <div className="gl">
       <div className="gl-main">
-        <ViewTransition name={`p-${p.slug}`} share="morph" default="none"><div className="gl-vt"><button ref={box} type="button" className="gl-z" onPointerMove={move} onClick={() => setZoom(true)} aria-label={`Enlarge ${shots[i].l.toLowerCase()} view`}>{big}</button></div></ViewTransition>
+        <ViewTransition name={quick ? "auto" : `p-${p.slug}`} share="morph" default="none"><div className="gl-vt"><button ref={box} type="button" className="gl-z" onPointerMove={move} onClick={() => setZoom(true)} aria-label={`Enlarge ${shots[i].l.toLowerCase()} view`}>{big}</button></div></ViewTransition>
         <p className="gl-l" aria-live="polite">{shots[i].l}</p>
       </div>
       {shots.length > 1 && <ul className="gl-th">{shots.map((s, j) => <li key={s.l}><button type="button" aria-pressed={i === j} onClick={() => setI(j)} aria-label={s.l}><Image src={s.src} alt="" width={100} height={125} /></button></li>)}</ul>}

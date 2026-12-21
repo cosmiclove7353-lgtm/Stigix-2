@@ -17,7 +17,10 @@ const nextConfig: NextConfig = {
     : {
         // The browser only talks to this site. Next.js passes /api/* on to Flask.
         async rewrites() {
-          return [{ source: "/api/:path*", destination: `${api}/api/:path*` }];
+          return [
+            { source: "/favicon.ico", destination: "/images/brand/stigix-logo.svg" },
+            { source: "/api/:path*", destination: `${api}/api/:path*` },
+          ];
         },
         async redirects() {
           const go = (source: string, destination: string) => ({ source, destination, permanent: true });

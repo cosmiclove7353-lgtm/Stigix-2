@@ -39,8 +39,8 @@ export default async function Page({ params }: Props) {
     <>
       <SportHero cat={cat} sub={sub?.name} count={items.length} crumbs={crumbs} />
       <SubSelector cat={cat} sub={sub?.slug} />
-      <FeaturedUniform key={lead.slug} p={lead} noun={sub?.name ?? `${cat.name}, complete`} />
-      <Listing key={sub?.slug ?? cat.slug} items={items} />
+      <FeaturedUniform key={`featured-${lead.slug}`} p={lead} noun={sub?.name ?? `${cat.name}, complete`} />
+      <Listing key={`listing-${sub?.slug ?? cat.slug}`} items={items} />
       <MakeItYours cat={cat} />
       <OtherSports cats={next} />
       <Cta />

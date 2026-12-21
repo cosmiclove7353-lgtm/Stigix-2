@@ -1,6 +1,6 @@
 "use client";
 import Link from "next/link";
-import { useRef, useState } from "react";
+import { createContext, useContext, useEffect, useId, useRef, useState } from "react";
 import { WishButton } from "@/components/commerce/WishButton";
 import { Btn } from "@/components/ui/Button";
 import { Icon } from "@/components/ui/Icon";
@@ -11,19 +11,33 @@ import { openOverlay } from "@/stores/overlay";
 import { actions } from "@/stores/storefront";
 import type { Product } from "@/types/catalog";
 
+const Selection = createContext<{ colour: string; setColour: (name: string) => void }>({ colour: "Original", setColour: () => {} });
+export const useColour = () => useContext(Selection);
+export function ProductSelection({ children }: { children: React.ReactNode }) {
+  const [colour, setColour] = useState("Original");
+  return <Selection.Provider value={{ colour, setColour }}>{children}</Selection.Provider>;
+}
+
+export const palette = [...COLOURS, { name: "Orange", hex: "#fa7015" }];
 export function BuyBox({ p, full }: { p: Product; full?: boolean }) {
   const [size, setSize] = useState("");
-  const [colour, setColour] = useState("As shown");
+  const { colour, setColour } = useColour();
+  const id = useId();
+  const socks = p.type === "Socks";
+  const options = palette.filter(c => socks ? ["Grey", "Black", "Navy Blue"].includes(c.name) : p.colours.includes(c.name));
   const [qty, setQty] = useState(1);
   const [err, setErr] = useState(false);
   const [done, setDone] = useState(false);
+  const timer = useRef<number | undefined>(undefined);
+  useEffect(() => () => clearTimeout(timer.current), []);
   const first = useRef<HTMLInputElement>(null);
   const tpl = placesOf(p).length === 1 ? placesOf(p)[0].cat.template : undefined;
   const add = () => {
     if (p.sized && !size) { setErr(true); first.current?.focus(); return; }
-    actions.add({ slug: p.slug, size, qty, colour: `Color: ${colour}` });
+    actions.add({ slug: p.slug, size, qty, colour: `Color: ${colour === "Original" ? "As shown" : colour}` });
     setDone(true);
-    setTimeout(() => setDone(false), 1800);
+    clearTimeout(timer.current);
+    timer.current = window.setTimeout(() => setDone(false), 1800);
     openOverlay("bag");
   };
   return (
@@ -31,15 +45,16 @@ export function BuyBox({ p, full }: { p: Product; full?: boolean }) {
       <fieldset>
         <legend>Color <span>{colour}</span></legend>
         <div className="sw">
-          <label className="sw-own"><input type="radio" name={`c-${p.slug}`} checked={colour === "As shown"} onChange={() => setColour("As shown")} /><span>As shown</span></label>
-          {COLOURS.map((c) => <label key={c.name} title={c.name}><input type="radio" name={`c-${p.slug}`} checked={colour === c.name} onChange={() => setColour(c.name)} aria-label={c.name} /><i style={{ background: c.hex }} /></label>)}
+          <label className="sw-own"><input type="radio" name={`c-${id}`} checked={colour === "Original"} onChange={() => setColour("Original")} /><span>{socks ? "Original (Red)" : "Original"}</span></label>
+          {options.map((c) => <label key={c.name} title={c.name}><input type="radio" name={`c-${id}`} checked={colour === c.name} onChange={() => setColour(c.name)} aria-label={c.name} /><i style={{ background: c.hex, color: ["Pure White", "Off White", "Light Green", "Yellow", "Dark Yellow", "Light Blue", "Orange"].includes(c.name) ? "#111" : "#fff" }} /></label>)}
         </div>
+        {!socks && <small>Custom colour preview &middot; Availability confirmed with your quote.</small>}
       </fieldset>
       {p.sized && (
-        <fieldset aria-describedby={err ? `e-${p.slug}` : undefined}>
+        <fieldset aria-describedby={err ? `e-${id}` : undefined}>
           <legend>Size {full && <Link href="/size-guide/">Size guide</Link>}</legend>
-          <div className="sz">{[...SIZES, "Mixed"].map((s, i) => <label key={s}><input ref={i ? undefined : first} type="radio" name={`s-${p.slug}`} checked={size === s} onChange={() => { setSize(s); setErr(false); }} /><span>{s}</span></label>)}</div>
-          {err && <p className="err" id={`e-${p.slug}`} role="alert">Choose a size. Pick Mixed to list team sizes with your request.</p>}
+          <div className="sz">{[...SIZES, "Mixed"].map((s, i) => <label key={s}><input ref={i ? undefined : first} type="radio" name={`s-${id}`} checked={size === s} onChange={() => { setSize(s); setErr(false); }} /><span>{s}</span></label>)}</div>
+          {err && <p className="err" id={`e-${id}`} role="alert">Choose a size. Pick Mixed to list team sizes with your request.</p>}
         </fieldset>
       )}
       <div className="buy-row">

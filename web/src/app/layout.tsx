@@ -15,6 +15,7 @@ const text = localFont({ src: "../../public/fonts/instrument-sans-latin-wght-nor
 
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
+  icons: { icon: "/images/brand/stigix-logo.svg" },
   title: { default: "STIGIX | Custom Sports Apparel and Teamwear", template: "%s | STIGIX" },
   description: "Custom sports apparel for cricket, soccer, baseball, basketball, field hockey and track. Pre-designed team kits and bespoke requests, cut and sewn or sublimated.",
   openGraph: { siteName: "STIGIX", type: "website", locale: "en_CA", images: [{ url: "/images/brand/stigix-share-card.jpg", width: 1200, height: 630, alt: "STIGIX custom sports apparel" }] },
